@@ -74,6 +74,8 @@ git diff --exit-code -- docs/skills.csv docs/skills.json docs/summary.json
 python -m http.server 8080 --bind 127.0.0.1 --directory docs
 ```
 
+The [automated checks](https://github.com/aminreza3303/skill-lens/actions/workflows/ci.yml) compare all 16 CSV columns with the JSON export for every skill. They check each citation against that skill’s pinned file list and validate line number formatting. They don’t fetch the upstream text or verify what a cited line says.
+
 Open [localhost:8080](http://127.0.0.1:8080/). The checked-in files also work without fetching the inputs. Serve the docs directory directly to use the catalog.
 
 For a separate private inventory with BM25 ranking, see [local search](SEARCH.md) or [try fictional data](https://aminreza3303.github.io/skill-lens/demo/).

@@ -28,6 +28,30 @@ class AuditTests(unittest.TestCase):
                 )
         self.assertEqual(urls, {r["url"] for r in self.rows})
 
+    def test_evidence_refers_to_files_pinned_for_that_skill(self):
+        # A global set of URLs cannot catch swapped rows or citations borrowed
+        # from another skill. Check each published location against its own pin.
+        pins = {
+            (source["repo"], item["dir"].split("/")[-1]): (source["commit"], item)
+            for source in self.manifest.values()
+            for item in source["skills"]
+        }
+        for row in self.rows:
+            with self.subTest(skill=row["name"]):
+                commit, item = pins[row["source"], row["name"]]
+                self.assertEqual(
+                    row["url"],
+                    f"https://github.com/{row['source']}/blob/{commit}/{item['dir']}/SKILL.md",
+                )
+                self.assertEqual(row["code"] + row["manifests"], len(item["files"]) - 1)
+                self.assertEqual(len(row["flags"]), len(set(row["flags"])))
+                for flag, citation in zip(row["flags"], row["evidence"], strict=True):
+                    label, location = citation.split(" · ", 1)
+                    path, line = location.rsplit(":", 1)
+                    self.assertEqual(label, flag)
+                    self.assertIn(path, item["files"])
+                    self.assertRegex(line, r"^[1-9][0-9]*$")
+
     def test_evidence_and_hosts(self):
         for row in self.rows:
             self.assertIn(row["stage"], STAGES)
@@ -46,9 +70,19 @@ class AuditTests(unittest.TestCase):
             entries = list(csv.DictReader(f))
         self.assertEqual(len(entries), len(self.rows))
         for csvrow, row in zip(entries, self.rows):
-            self.assertEqual(csvrow["url"], row["url"])
-            self.assertEqual(csvrow["stage"], row["stage"])
-            self.assertEqual([csvrow[k] for k in HOSTS], list(row["compat"].values()))
+            with self.subTest(skill=row["name"]):
+                expected = {
+                    **row,
+                    **row["compat"],
+                    "cues": ", ".join(row["cues"]),
+                    "flags": ", ".join(row["flags"]),
+                    "evidence": " | ".join(row["evidence"]),
+                }
+                del expected["compat"]
+                for key, value in expected.items():
+                    text = str(value)
+                    expected[key] = "'" + text if text.startswith(("=", "+", "-", "@")) else text
+                self.assertEqual(csvrow, expected)
 
     def test_stage_review_is_consistent(self):
         fixes = json.loads((ROOT / "data/stage-review.json").read_text())
