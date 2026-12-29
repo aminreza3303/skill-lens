@@ -1,0 +1,542 @@
+{
+  "accesslint-audit": [
+    "Quality",
+    "Checks an existing implementation for accessibility or contrast problems."
+  ],
+  "accesslint-diff": [
+    "Quality",
+    "Checks an existing implementation for accessibility or contrast problems."
+  ],
+  "agent-eval": [
+    "Quality",
+    "Evaluates the behavior of software or an agent."
+  ],
+  "agent-harness-construction": [
+    "Build",
+    "Implements agent or retrieval infrastructure."
+  ],
+  "ai-blog-intro-writer": [
+    "Growth",
+    "Creates marketing content for audience acquisition."
+  ],
+  "ai-code-generation-guardrails": [
+    "Quality",
+    "Evaluates the behavior of software or an agent."
+  ],
+  "ai-content-outline-generator": [
+    "Growth",
+    "Creates marketing content for audience acquisition."
+  ],
+  "android-clean-architecture": [
+    "Build",
+    "Implements application architecture patterns."
+  ],
+  "android_ui_verification": [
+    "Quality",
+    "Evaluates the behavior of software or an agent."
+  ],
+  "angular-developer": [
+    "Build",
+    "Implements application architecture patterns."
+  ],
+  "api-design": [
+    "Build",
+    "Designs a software interface or data model rather than a visual layout."
+  ],
+  "api-design-principles": [
+    "Build",
+    "Designs a software interface or data model rather than a visual layout."
+  ],
+  "architecture-decision-records": [
+    "Planning",
+    "Captures the intended outcome or decisions before implementation."
+  ],
+  "autonomous-agent-harness": [
+    "Build",
+    "Implements agent or retrieval infrastructure."
+  ],
+  "azure-monitor-audit": [
+    "Operations",
+    "Manages service reliability and infrastructure."
+  ],
+  "blog-title-generator": [
+    "Growth",
+    "Creates marketing content for audience acquisition."
+  ],
+  "boring-marketing-audience-research": [
+    "Discovery",
+    "Investigates customer needs and market segments."
+  ],
+  "bug-hunter": [
+    "Quality",
+    "Evaluates the behavior of software or an agent."
+  ],
+  "business-continuity": [
+    "Operations",
+    "Manages service reliability and infrastructure."
+  ],
+  "content-hash-cache-pattern": [
+    "Build",
+    "Implements application runtime behavior."
+  ],
+  "conventional-commit-review": [
+    "Quality",
+    "Inspects changes and failing checks in a code review."
+  ],
+  "crosspost": [
+    "Growth",
+    "Creates marketing content for audience acquisition."
+  ],
+  "customer-psychographic-profiler": [
+    "Discovery",
+    "Investigates customer needs and market segments."
+  ],
+  "dart-flutter-patterns": [
+    "Build",
+    "Implements application architecture patterns."
+  ],
+  "database-design": [
+    "Build",
+    "Designs a software interface or data model rather than a visual layout."
+  ],
+  "ddd-strategic-design": [
+    "Build",
+    "Designs a software interface or data model rather than a visual layout."
+  ],
+  "define-goal": [
+    "Planning",
+    "Captures the intended outcome or decisions before implementation."
+  ],
+  "design-token-contrast": [
+    "Quality",
+    "Checks an existing implementation for accessibility or contrast problems."
+  ],
+  "django-celery": [
+    "Build",
+    "Implements application runtime behavior."
+  ],
+  "django-patterns": [
+    "Build",
+    "Implements application architecture patterns."
+  ],
+  "error-handling": [
+    "Build",
+    "Implements application runtime behavior."
+  ],
+  "eval-harness": [
+    "Quality",
+    "Evaluates the behavior of software or an agent."
+  ],
+  "figma-use": [
+    "Design",
+    "Produces interface design assets."
+  ],
+  "gh-address-comments": [
+    "Quality",
+    "Inspects changes and failing checks in a code review."
+  ],
+  "gh-fix-ci": [
+    "Quality",
+    "Inspects changes and failing checks in a code review."
+  ],
+  "git-submodule-release-archive-coverage": [
+    "Launch",
+    "Checks the contents of a distributable release archive."
+  ],
+  "graceful-shutdown": [
+    "Build",
+    "Implements application runtime behavior."
+  ],
+  "growth-log": [
+    "Cross-functional",
+    "Captures lessons from completed work rather than measuring customer growth."
+  ],
+  "grpc-golang": [
+    "Build",
+    "Implements application architecture patterns."
+  ],
+  "homelab-network-readiness": [
+    "Operations",
+    "Manages service reliability and infrastructure."
+  ],
+  "homelab-network-setup": [
+    "Operations",
+    "Manages service reliability and infrastructure."
+  ],
+  "iceberg-snapshot-maintenance-review": [
+    "Operations",
+    "Manages service reliability and infrastructure."
+  ],
+  "ios-icon-gen": [
+    "Design",
+    "Produces interface design assets."
+  ],
+  "iterative-retrieval": [
+    "Build",
+    "Implements agent or retrieval infrastructure."
+  ],
+  "jpa-patterns": [
+    "Build",
+    "Implements application architecture patterns."
+  ],
+  "kubernetes-crd-storage-version-audit": [
+    "Operations",
+    "Audits Kubernetes storage migrations and served API versions."
+  ],
+  "kubernetes-patterns": [
+    "Operations",
+    "Manages Kubernetes workloads, scaling and resource limits."
+  ],
+  "laravel-patterns": [
+    "Build",
+    "Implements Laravel services, routes and database access."
+  ],
+  "lead-intelligence": [
+    "Growth",
+    "Finds sales prospects and prepares outreach."
+  ],
+  "linear": [
+    "Planning",
+    "Organizes project work and tracks issues in Linear."
+  ],
+  "local-llm-expert": [
+    "Operations",
+    "Runs local inference servers and manages memory constraints."
+  ],
+  "logic-diff": [
+    "Quality",
+    "Checks whether two code versions behave equivalently."
+  ],
+  "logistics-exception-management": [
+    "Operations",
+    "Handles shipment delays, losses and carrier disputes."
+  ],
+  "mailtrap-email-integration": [
+    "Build",
+    "Connects application code to a transactional email API."
+  ],
+  "mcp-dependency-review": [
+    "Quality",
+    "Checks MCP dependency declarations before approval."
+  ],
+  "mcp-tool-developer": [
+    "Build",
+    "Implements MCP servers and their tools."
+  ],
+  "metric-reconciliation": [
+    "Quality",
+    "Verifies conflicting metric calculations against each other."
+  ],
+  "mise-configurator": [
+    "Build",
+    "Configures local development toolchains with mise."
+  ],
+  "monte-carlo-monitor-creation": [
+    "Operations",
+    "Configures monitors for ongoing data health checks."
+  ],
+  "motion-advanced": [
+    "Design",
+    "Defines interaction and gesture animations for interfaces."
+  ],
+  "motion-foundations": [
+    "Design",
+    "Defines motion tokens and interaction timing."
+  ],
+  "multi-agent-architect": [
+    "Build",
+    "Architects and implements cooperating software agents."
+  ],
+  "mybatis-patterns": [
+    "Build",
+    "Implements SQL mapping and transactions with MyBatis."
+  ],
+  "mysql-patterns": [
+    "Build",
+    "Defines MySQL schemas, indexes and database access patterns."
+  ],
+  "netmiko-ssh-automation": [
+    "Operations",
+    "Collects and manages network device configuration."
+  ],
+  "network-bgp-diagnostics": [
+    "Operations",
+    "Troubleshoots routing sessions and connectivity issues."
+  ],
+  "network-config-validation": [
+    "Quality",
+    "Checks network configuration for errors before deployment."
+  ],
+  "npm-package-exports-audit": [
+    "Quality",
+    "Verifies package exports across different module consumers."
+  ],
+  "ocfl-inventory-content-manifest-audit": [
+    "Quality",
+    "Detects inconsistent paths in versioned storage inventories."
+  ],
+  "ocfl-inventory-sidecar-fixity-verification": [
+    "Quality",
+    "Checks inventory files against their recorded checksums."
+  ],
+  "ocfl-object-root-declaration-audit": [
+    "Quality",
+    "Verifies storage format markers against the specification."
+  ],
+  "oneroster-csv-validator": [
+    "Quality",
+    "Validates roster files and cross-file relationships."
+  ],
+  "onnx-opset-compatibility-audit": [
+    "Quality",
+    "Tests model compatibility and numerical output."
+  ],
+  "openapi-spec-generation": [
+    "Build",
+    "Produces OpenAPI contracts for application endpoints."
+  ],
+  "orch-add-feature": [
+    "Build",
+    "Delivers a new feature from initial plan through tested code."
+  ],
+  "orch-change-feature": [
+    "Build",
+    "Changes the implementation and tests of an existing feature."
+  ],
+  "organization-design": [
+    "Operations",
+    "Maintains departmental staffing and budget records."
+  ],
+  "pagespeed-enhancer": [
+    "Quality",
+    "Audits performance and accessibility using Lighthouse."
+  ],
+  "pakistan-payments-stack": [
+    "Build",
+    "Integrates payment providers into applications."
+  ],
+  "pi-web-search": [
+    "Discovery",
+    "Finds and retrieves source material through web search."
+  ],
+  "plan-orchestrate": [
+    "Planning",
+    "Breaks a written plan into executable tasks."
+  ],
+  "plankton-code-quality": [
+    "Quality",
+    "Enforces formatting and lint checks during editing."
+  ],
+  "postgres-patterns": [
+    "Build",
+    "Implements PostgreSQL schemas and query optimizations."
+  ],
+  "prisma-patterns": [
+    "Build",
+    "Implements database access with Prisma."
+  ],
+  "product-decision-agent": [
+    "Planning",
+    "Prioritizes requirements and roadmap decisions."
+  ],
+  "product-engineering-propose": [
+    "Discovery",
+    "Researches the evidence for a proposed product idea."
+  ],
+  "product-lens": [
+    "Discovery",
+    "Investigates whether a product solves a worthwhile problem."
+  ],
+  "product-manager": [
+    "Planning",
+    "Turns product evidence into experiments and delivery plans."
+  ],
+  "production-scheduling": [
+    "Operations",
+    "Schedules manufacturing jobs and balances production lines."
+  ],
+  "prompt-caching-strategy": [
+    "Build",
+    "Changes prompt structure to improve cache reuse."
+  ],
+  "pytorch-patterns": [
+    "Build",
+    "Implements training pipelines and models in PyTorch."
+  ],
+  "quality-nonconformance": [
+    "Quality",
+    "Investigates manufacturing defects and corrective actions."
+  ],
+  "quarkus-patterns": [
+    "Build",
+    "Implements Java services and messaging in Quarkus."
+  ],
+  "quarkus-verification": [
+    "Quality",
+    "Runs project checks, tests and static analysis."
+  ],
+  "rails-patterns": [
+    "Build",
+    "Implements Rails application structure and business logic."
+  ],
+  "ralphinho-rfc-pipeline": [
+    "Planning",
+    "Decomposes a proposal into dependent units of work."
+  ],
+  "react-native-patterns": [
+    "Build",
+    "Implements mobile app navigation and data flow."
+  ],
+  "react-patterns": [
+    "Build",
+    "Implements React components, hooks and form behavior."
+  ],
+  "recsys-pipeline-architect": [
+    "Build",
+    "Defines the software pipeline behind recommendations."
+  ],
+  "redis-patterns": [
+    "Build",
+    "Implements Redis caching, locks and messaging."
+  ],
+  "review-multi-agent-orchestration": [
+    "Quality",
+    "Reviews agent workflows for conflicts and missing safeguards."
+  ],
+  "santa-method": [
+    "Quality",
+    "Uses independent reviews to verify output against a rubric."
+  ],
+  "scientific-db-openalex-database": [
+    "Discovery",
+    "Finds scholarly literature and citation data."
+  ],
+  "scientific-db-pubmed-database": [
+    "Discovery",
+    "Retrieves biomedical publications and references."
+  ],
+  "scientific-thinking-literature-review": [
+    "Discovery",
+    "Finds and synthesizes evidence from academic publications."
+  ],
+  "sentry": [
+    "Operations",
+    "Investigates live application errors and service health."
+  ],
+  "sequence-psychologist": [
+    "Growth",
+    "Plans email sequences to nurture prospective customers."
+  ],
+  "skill-comply": [
+    "Quality",
+    "Tests whether agents follow their configured instructions."
+  ],
+  "snowflake-development": [
+    "Build",
+    "Builds data pipelines and SQL logic in Snowflake."
+  ],
+  "social-publisher": [
+    "Growth",
+    "Schedules and publishes social content across channels."
+  ],
+  "springboot-patterns": [
+    "Build",
+    "Implements Spring Boot services and APIs."
+  ],
+  "springboot-tdd": [
+    "Quality",
+    "Drives Spring Boot changes with automated tests."
+  ],
+  "story-bible-continuity": [
+    "Quality",
+    "Detects continuity contradictions across a manuscript."
+  ],
+  "swift-actor-persistence": [
+    "Build",
+    "Implements thread-safe persistence in Swift."
+  ],
+  "swift-concurrency-6-2": [
+    "Build",
+    "Implements concurrent work in Swift."
+  ],
+  "tdd": [
+    "Quality",
+    "Uses failing tests to drive implementation and refactoring."
+  ],
+  "tech-writing-proofread": [
+    "Quality",
+    "Checks technical documents for language and consistency errors."
+  ],
+  "terraform-patterns": [
+    "Operations",
+    "Manages infrastructure state and provisioning with Terraform."
+  ],
+  "terraform-skill": [
+    "Operations",
+    "Manages infrastructure as code with Terraform."
+  ],
+  "tinystruct-patterns": [
+    "Build",
+    "Implements applications with the tinystruct Java framework."
+  ],
+  "track-management": [
+    "Planning",
+    "Organizes feature and maintenance work into delivery tracks."
+  ],
+  "ui-lint": [
+    "Quality",
+    "Lints interfaces for design system violations."
+  ],
+  "ui-review": [
+    "Quality",
+    "Reviews UI code for compliance and accessibility issues."
+  ],
+  "ui-to-vue": [
+    "Build",
+    "Converts design references into working Vue components."
+  ],
+  "ui-visual-validator": [
+    "Quality",
+    "Tests rendered interfaces against visual and accessibility criteria."
+  ],
+  "unified-notifications-ops": [
+    "Operations",
+    "Coordinates alerts across connected work systems."
+  ],
+  "verification-loop": [
+    "Quality",
+    "Verifies code changes with build, lint and test checks."
+  ],
+  "vibe-code-auditor": [
+    "Quality",
+    "Inspects generated code for structural and reliability defects."
+  ],
+  "wcag-audit-patterns": [
+    "Quality",
+    "Tests web accessibility against WCAG criteria."
+  ],
+  "weather-data-lifecycle-management": [
+    "Operations",
+    "Manages retention and cleanup of weather data."
+  ],
+  "web-artifacts-builder": [
+    "Build",
+    "Builds interactive HTML artifacts with frontend frameworks."
+  ],
+  "web-perimeter-owasp-2025-audit": [
+    "Quality",
+    "Audits the website perimeter for security findings."
+  ],
+  "what-could-break": [
+    "Quality",
+    "Checks for regressions beyond the changed lines."
+  ],
+  "winui-app": [
+    "Build",
+    "Creates and develops Windows desktop applications."
+  ],
+  "zip-filename-encoding-audit": [
+    "Quality",
+    "Verifies ZIP filename encodings and metadata consistency."
+  ]
+}

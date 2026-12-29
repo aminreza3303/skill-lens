@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Skill Lens · Local skill search</title>
+<style>:root { --ink:#162d37; --sub:#516771; --line:#d0dbd9; --green:#04644f; color:var(--ink); background:#f5f7f4; font:16px/1.52 "Avenir Next",system-ui,sans-serif }
+* { box-sizing:border-box }
+body { margin:0 auto; width:min(1120px,92%) }
+header,strong,.row,.toolbar,#examples,.choice,.term { display:flex; align-items:center; gap:12px }
+header,.row,.choice { justify-content:space-between }
+header { padding:20px 0; border-bottom:1px solid var(--line) }
+strong { font-size:23px; letter-spacing:-.9px; gap:8px }
+svg,a { color:var(--green) }
+#tag,#count,.row span,footer,small { color:var(--sub) }
+h1 { font-size:clamp(32px,4.2vw,51px); letter-spacing:-.055em; margin:32px 0 6px; line-height:1.15 }
+h2 { margin:0; font-size:17px; letter-spacing:-.3px }
+p { margin:0; overflow-wrap:anywhere }
+.toolbar { margin:22px 0 10px }
+input,select,button { font:inherit; color:inherit; background:white; cursor:pointer; border:1px solid #a6b8b6; border-radius:8px; padding:11px 14px; min-width:0 }
+input { flex:1; cursor:text }
+select { max-width:26% }
+button:hover,select:hover { background:#ecf4ef }
+:focus-visible { outline:3px solid #1b766a; outline-offset:2px }
+#examples { flex-wrap:wrap; gap:6px 14px; margin:8px 0 23px }
+#examples button { font-size:14px; color:var(--green); padding:4px 0; border:0; border-radius:0; background:none; text-decoration:underline; text-underline-offset:3px }
+.columns { display:grid; grid-template-columns:1fr 1.24fr; border:1px solid var(--line); border-radius:12px; background:white; overflow:hidden }
+section { border-right:1px solid var(--line); min-width:0 }
+.row { padding:16px 20px; font-size:14px }
+#list { overflow:auto; height:418px; scrollbar-width:thin; scrollbar-color:#bdcecc white }
+.choice { text-align:left; border:none; border-top:1px solid #e1e9e6; border-radius:0; width:100%; padding:12px 20px; font-weight:600; font-size:16px }
+.choice[aria-pressed=true] { background:#e0f2ea; box-shadow:inset 4px 0 var(--green); color:#045445 }
+.choice span { overflow-wrap:anywhere }
+small { display:block; font-size:13px; font-weight:400 }
+code,.choice b { font:14px/1.5 ui-monospace,monospace; overflow-wrap:anywhere }
+aside { padding:26px 30px; min-width:0 }
+aside h2 { font-size:26px; letter-spacing:-1px; overflow-wrap:anywhere }
+aside p { margin:14px 0; color:#334c57; white-space:pre-line }
+h3 { margin:24px 0 12px; font-size:16px }
+.term { margin-top:9px; display:grid; grid-template-columns: minmax(65px,1fr) 2.4fr 56px }
+.term div { background:#e8eeeb; border-radius:3px }
+.term i { display:block; height:10px; border-radius:3px; background:#17816c }
+.term code:last-child { text-align:right }
+details { border-top:1px solid var(--line); margin-top:18px; padding-top:12px; font-size:14px }
+summary { cursor:pointer; font-weight:600 }
+details code { display:block; margin:12px 0 }
+footer { margin:18px 0 28px; font-size:14px }
+footer a { margin-left:8px }
+@media(max-width:760px) {
+  header { padding:15px 0 }
+  strong { font-size:19px }
+  #tag { font-size:13px }
+  .toolbar { flex-wrap:wrap; gap:8px }
+  input { flex:1 0 100% }
+  select { flex:1; max-width:calc(50% - 4px); font-size:14px; padding:10px 6px }
+  .columns { grid-template-columns:1fr }
+  #list { height:194px }
+  section { border-right:0; border-bottom:1px solid var(--line) }
+  .choice,aside,.row { padding:12px 16px }
+  aside h2 { font-size:23px }
+}
+</style>
+</head>
+<body>
+<header>
+  <strong><svg width="31" height="31" viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="currentColor" stroke-width="3"/><path d="M21 21L30 30M8 13H18M13 8V18" stroke="currentColor" stroke-width="3"/></svg>Skill Lens</strong>
+  <div id="tag"></div>
+</header>
+<main>
+<h1>Which skill fits the task?</h1>
+<p id="count"></p>
+<div class="toolbar">
+  <input type="search" id="query" aria-label="Search by name or task" placeholder="Search names and descriptions" autocomplete="off" spellcheck="false">
+  <select aria-label="Source" id="source"><option value="">All sources</option></select>
+  <select aria-label="Ranking rule" id="method">
+    <option value="bm25">BM25</option><option value="overlap">Word overlap</option>
+  </select>
+</div>
+<div id="examples"></div>
+<div class="columns">
+  <section><div class="row"><h2 id="results" aria-live="polite"></h2><span id="metric"></span></div><div id="list"></div></section>
+  <aside id="detail"></aside>
+</div>
+<footer>Search runs in this tab. Selecting a skill only shows its metadata. <a href="https://github.com/aminreza3303/skill-lens" target="_blank" rel="noreferrer">Source &amp; evaluation ↗</a></footer>
+</main>
+<script id="data" type="application/json">{"demo": true, "rows": [{"name": "pytest-builder", "description": "Write Python unit tests with pytest. Build reusable fixtures, parametrize boundary cases and mock calls to an external API.", "sources": ["Juniper Lab", "Harbor Tools"], "paths": []}, {"name": "flake-hunter", "description": "Debug intermittent test failures in CI. Replay random seeds, isolate test order dependencies and compare local runs with the build runner.", "sources": ["Harbor Tools"], "paths": []}, {"name": "trace-reader", "description": "Trace a Python exception from the traceback to the failing function. Reproduce the crash with minimal input and suggest a regression test.", "sources": ["Juniper Lab"], "paths": []}, {"name": "cpu-profile", "description": "Profile slow Python code with sampling and flame graphs. Find hot functions and benchmark a change against a representative workload.", "sources": ["Juniper Lab"], "paths": []}, {"name": "contract-diff", "description": "Compare two OpenAPI schemas for breaking API changes. Flag renamed fields, new required parameters and incompatible response types before release.", "sources": ["Harbor Tools"], "paths": []}, {"name": "http-replay", "description": "Reproduce a failed API request in a local test environment. Replay HTTP traffic with redacted headers and inspect status codes and response bodies.", "sources": ["Harbor Tools"], "paths": []}, {"name": "search-scorecard", "description": "Evaluate ranked search results against labeled queries. Compare retrieval systems using recall, MRR and precision at k. Inspect missed documents.", "sources": ["Juniper Lab", "Elm Index"], "paths": []}, {"name": "chunk-planner", "description": "Split long documents into passages for retrieval. Preserve headings, choose chunk overlap and check token counts before embedding.", "sources": ["Elm Index"], "paths": []}, {"name": "hybrid-search", "description": "Build a search pipeline that combines BM25 keyword retrieval and dense vector similarity. Merge ranked results with reciprocal rank fusion.", "sources": ["Elm Index"], "paths": []}, {"name": "citation-check", "description": "Check whether generated answers are supported by their cited passages. Mark unsupported claims and highlight missing evidence from retrieved documents.", "sources": ["Elm Index"], "paths": []}, {"name": "prompt-trials", "description": "Run a fixed evaluation set against two prompt versions. Grade answer quality with a rubric and compare latency and token cost by task.", "sources": ["Juniper Lab"], "paths": []}, {"name": "schema-watch", "description": "Detect schema drift in incoming CSV files. Find unexpected columns, missing values, duplicate rows and data type changes before import.", "sources": ["Copper Metrics"], "paths": []}, {"name": "query-plan", "description": "Debug slow SQL queries in PostgreSQL. Read EXPLAIN ANALYZE output, inspect sequential scans and compare index choices.", "sources": ["Copper Metrics", "Harbor Tools"], "paths": []}, {"name": "migration-review", "description": "Review database migration scripts for long locks and unsafe backfills. Plan a staged schema change with a rollback path.", "sources": ["Harbor Tools"], "paths": []}, {"name": "funnel-report", "description": "Measure conversion between events in a product funnel. Find where users drop out of signup and break down results by acquisition channel.", "sources": ["Copper Metrics"], "paths": []}, {"name": "cohort-retention", "description": "Group users by signup week and chart retention over time. Compare repeat activity across cohorts and explain gaps in event tracking.", "sources": ["Copper Metrics"], "paths": []}, {"name": "experiment-readout", "description": "Analyze an A/B test for a product change. Check sample balance and estimate conversion lift with confidence intervals.", "sources": ["Copper Metrics"], "paths": []}, {"name": "layout-review", "description": "Review responsive page design at mobile and desktop widths. Check visual hierarchy, typography, spacing and alignment against the design brief.", "sources": ["Paper Kite"], "paths": []}, {"name": "keyboard-audit", "description": "Test web accessibility without a mouse. Check keyboard navigation, focus order, dialog traps and labels for screen readers.", "sources": ["Paper Kite"], "paths": []}, {"name": "pixel-diff", "description": "Compare browser screenshots against a visual baseline. Detect layout regression after a CSS change and isolate differences across viewport sizes.", "sources": ["Paper Kite", "Harbor Tools"], "paths": []}, {"name": "incident-timeline", "description": "Reconstruct a production outage from alerts, logs and deployment events. Summarize customer impact, recovery steps and unresolved questions.", "sources": ["Harbor Tools"], "paths": []}, {"name": "release-notes", "description": "Draft release notes from merged changes. Group user-facing fixes, describe new features and call out migration steps for breaking changes.", "sources": ["Paper Kite"], "paths": []}]}</script>
+<script>// The browser report and Node tests run this same function.
+function searchSkills(rows, query, method = 'bm25') {
+  function tokenize(text) {
+    return text.toLowerCase().normalize('NFC').match(/[\p{L}\p{N}][\p{L}\p{N}\p{M}]*/gu) || []
+  }
+
+  const requested = [...new Set(tokenize(query))]
+  const documents = rows.map(row => {
+    const words = tokenize(row.name + ' ' + row.description)
+    const counts = new Map()
+    for (const word of words) counts.set(word, (counts.get(word) || 0) + 1)
+    return { row, length: words.length, counts }
+  })
+
+  const n = documents.length
+  const average = documents.reduce((sum, doc) => sum + doc.length, 0) / n || 1
+  const idf = new Map()
+  for (const term of requested) {
+    const df = documents.filter(doc => doc.counts.has(term)).length
+    idf.set(term, Math.log1p((n - df + 0.5) / (df + 0.5)))
+  }
+
+  const k1 = 1.2
+  const b = 0.75
+  const hits = []
+  for (const { row, length, counts } of documents) {
+    const norm = k1 * (1 - b + b * length / average)
+    const terms = []
+    for (const term of requested) {
+      const tf = counts.get(term)
+      if (!tf) continue
+      const score = method === 'overlap' ? 1 : idf.get(term) * tf * (k1 + 1) / (tf + norm)
+      terms.push({ term, score })
+    }
+    if (requested.length && !terms.length) continue
+    const score = terms.reduce((sum, match) => sum + match.score, 0)
+    hits.push({ row, score, terms })
+  }
+  // Name lookup takes priority without adding a fake term to the lexical score.
+  const name = query.trim().toLowerCase().normalize('NFC')
+  const exact = hit => Number(hit.row.name.toLowerCase().normalize('NFC') === name)
+  return hits.sort((a, b) =>
+    exact(b) - exact(a) || b.score - a.score || a.row.name.localeCompare(b.row.name, 'en'))
+
+}
+
+if (typeof module !== 'undefined') module.exports = { searchSkills }
+</script>
+<script>const el = id => document.getElementById(id)
+const { rows, demo } = JSON.parse(el('data').textContent)
+const sources = [...new Set(rows.flatMap(row => row.sources))].sort()
+const multi = rows.filter(row => row.sources.length > 1).length
+const versions = rows.reduce((n,row) => n + row.paths.length,0)
+
+function add(parent, tag, text='') {
+  const node = document.createElement(tag)
+  node.textContent = text
+  parent.append(node)
+  return node
+}
+
+el('tag').textContent = demo ? 'Fictional demo' : 'Local inventory'
+el('count').textContent = [
+  rows.length+' distinct names', sources.length+' sources',
+  multi+' names in multiple sources', ...(demo ? [] : [versions+' files'])
+].join(' · ')
+for (const source of sources) {
+  el('source').add(new Option(source+' ('+rows.filter(r=>r.sources.includes(source)).length+')',source))
+}
+
+function inspect(hit) {
+  const { row, terms, score } = hit
+  const detail = el('detail')
+  detail.replaceChildren()
+  add(detail,'h2',row.name)
+  add(detail,'small',row.sources.join(' · '))
+  add(detail,'p',row.description || 'Description unavailable.').dir = 'auto'
+  if (terms.length) {
+    if (row.name.toLowerCase().normalize('NFC') === el('query').value.trim().toLowerCase().normalize('NFC')) {
+      add(detail,'p','Exact name match. Shown first regardless of lexical score.')
+    }
+    add(detail,'h3','Why this matched')
+    const sorted = [...terms].sort((a,b)=>b.score-a.score)
+    for (const t of sorted) {
+      const line = add(detail,'div')
+      line.className = 'term'
+      add(line,'code',t.term)
+      add(add(line,'div'),'i').style.width = 100*t.score/sorted[0].score+'%'
+      add(line,'code',t.score.toFixed(3))
+    }
+    add(detail,'p',el('method').value === 'bm25'
+      ? 'BM25 score '+score.toFixed(3)+'. Rare terms carry more weight. Longer descriptions get a length adjustment.'
+      : score+' distinct query terms appear in the name or description. Each counts once.')
+  }
+  if (row.paths.length) {
+    const info = add(detail,'details')
+    add(info,'summary','File locations ('+row.paths.length+')')
+    for (const v of row.variants) {
+      add(info,'code',v.path)
+      if (v.description !== row.description) add(info,'p',v.description).dir = 'auto'
+    }
+    if (row.warnings.length) add(info,'p',row.warnings.join(', '))
+  }
+}
+
+function render() {
+  const source = el('source').value
+  const subset = rows.filter(row => !source || row.sources.includes(source))
+  const query = el('query').value.trim()
+  const hits = searchSkills(subset,query,el('method').value)
+  el('results').textContent = hits.length+' '+(hits.length === 1 ? 'result' : 'results')
+  el('metric').textContent = query ? 'Score' : 'A–Z'
+  const list = el('list')
+  list.replaceChildren()
+  list.scrollTop = 0
+  if (!hits.length) {
+    el('detail').textContent = 'No matching words. Try a shorter query or clear the source filter.'
+    return
+  }
+  let selected
+  for (const hit of hits) {
+    const button = add(list,'button')
+    button.className = 'choice'
+    const name = add(button,'span',hit.row.name)
+    add(name,'small',hit.row.sources.join(' · '))
+    if (query) add(button,'b',hit.score.toFixed(3))
+    button.setAttribute('aria-pressed','false')
+    button.onclick = () => {
+      selected?.setAttribute('aria-pressed','false')
+      selected = button
+      selected.setAttribute('aria-pressed','true')
+      inspect(hit)
+    }
+  }
+  list.firstChild.click()
+}
+
+const examples = demo ? [
+  ['Retrieval quality','Compare retrieval quality using recall and MRR'],
+  ['Check citations','Does the evidence support each claim in this answer?'],
+  ['Python fixtures','Add pytest fixtures for our API client']
+] : [['Python','python'],['Agent evaluation','agent evaluation'],['Design','design'],['GitHub','github']]
+for (const [label,query] of [...examples,['Show all','']]) {
+  add(el('examples'),'button',label).onclick = () => {
+    el('query').value = query
+    el('source').value = ''
+    render()
+  }
+}
+el('query').oninput = el('method').onchange = el('source').onchange = render
+if (demo) el('query').value = examples[0][1]
+render()
+</script>
+</body>
+</html>

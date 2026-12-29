@@ -1,25 +1,54 @@
 # Skill Lens
 
-Find an agent skill by describing a task. Compare two ranking rules, inspect each word’s contribution and see where duplicate names came from. The result is a single searchable HTML file that works offline.
+**1,000 agent skills across the product lifecycle.** Pick a stage, compare Claude Code, OpenAI Codex and Antigravity, and follow each portability flag back to a file and line.
 
-[Try the fictional catalog](https://aminreza3303.github.io/skill-lens/) · [Inspect the ranker](lens/rank.js) · [Review the evaluation queries](examples/queries.json)
+[Explore the catalog](https://aminreza3303.github.io/skill-lens/) · [CSV](https://aminreza3303.github.io/skill-lens/skills.csv) · [JSON](https://aminreza3303.github.io/skill-lens/skills.json) · [گزارش فارسی](REPORT.fa.md)
 
-[![A search for retrieval quality shows the score contributed by recall, MRR and other matching words](preview.png)](https://aminreza3303.github.io/skill-lens/)
+[![Portability signals for the three coding environments](comparison.png)](https://aminreza3303.github.io/skill-lens/)
 
-## An experiment you can repeat
+## What changes when you switch hosts?
 
-Choose **Check citations** in the demo. The intended result, `citation-check`, lands third with BM25. Switch to **Word overlap** and it moves to second. Select a result to see which terms contributed to its score.
+**216** skills triggered no rule. **643** raised setup signals in all three environments. **141** triggered a review in at least one environment. These are static findings from 1,000 instruction files, 329 code files in 81 skill directories and six dependency manifests. No third-party skill was installed or run.
 
-| Ranking rule | Correct first | In the first three | Mean reciprocal rank |
+| Environment | Candidate | Check setup | Review first |
 | --- | ---: | ---: | ---: |
-| BM25 | 14/16 | 16/16 | 0.927 |
-| Word overlap | 14/16 | 16/16 | 0.938 |
+| Claude Code | 216 | 748 | 36 |
+| OpenAI Codex | 216 | 660 | 124 |
+| Antigravity | 216 | 647 | 137 |
 
-These are 16 hand-written tasks over 22 fictional skills. Both methods find the right skill first equally often. Simple overlap has a small edge on the remaining queries. This is a reproducible example, too small to choose a universal winner. Add queries from your own workflow before choosing a default.
+A shared instruction format can hide dependencies on one host. Open [Playwright](https://aminreza3303.github.io/skill-lens/?skill=playwright). The OpenAI skill uses a Codex-specific path. Check the runtime on Codex and map that path on other hosts.
 
-## Build a private inventory
+There are false positives too. [Figma implementation](https://aminreza3303.github.io/skill-lens/?skill=figma-implement-design) mentions a Claude-specific filename in a conditional instruction. The rule flags the mention even though some tasks never use that branch. Check the cited line before discarding a skill.
 
-Use Python 3.10+ from the repository root.
+The counts reflect the mix of sources and the markers we looked for. They cannot establish which product works best. Codex here means the coding agent. A normal ChatGPT conversation or an arbitrary GPT model has not been evaluated.
+
+## One product, eight handoffs
+
+Imagine a team building a shared inbox for support requests. The following is a suggested workflow using entries from the catalog. Each step has a deliverable the next person can check.
+
+| Stage | Skill | Deliverable |
+| --- | --- | --- |
+| Discovery | [market-research](https://aminreza3303.github.io/skill-lens/?skill=market-research) | Compare how three competing inboxes handle duplicate replies. Link each claim to evidence. |
+| Planning | [to-prd](https://aminreza3303.github.io/skill-lens/?skill=to-prd) | Define when a reply belongs to one owner and what happens on timeout. |
+| Design | [frontend-design](https://aminreza3303.github.io/skill-lens/?skill=frontend-design) | Show the assignment state and the conflict message to both operators. |
+| Build | [backend-patterns](https://aminreza3303.github.io/skill-lens/?skill=backend-patterns) | Specify a claim operation that rejects a second owner. |
+| Quality | [webapp-testing](https://aminreza3303.github.io/skill-lens/?skill=webapp-testing) | Race two sessions and capture which reply reached the customer. |
+| Launch | [vercel-deploy](https://aminreza3303.github.io/skill-lens/?skill=vercel-deploy) | Prepare a preview for the support team and record a rollback point. |
+| Operations | [incident-management](https://aminreza3303.github.io/skill-lens/?skill=incident-management) | Assign an incident owner if duplicate replies rise after rollout. |
+| Growth | [growth-loops](https://aminreza3303.github.io/skill-lens/?skill=growth-loops) | Test whether inviting a teammate leads to repeat shared-inbox use. |
+
+## Method
+
+1. **Freeze the inputs.** [Four repositories](SOURCES.md) contributed 19 Anthropic entries, 35 OpenAI entries, 307 ECC entries and 639 Agentic Awesome Skills entries. [The manifest](data/manifest.json) records exact commits and paths. No private inventory enters the public dataset.
+2. **Assign a stage.** [The classifier](lens/stages.py) matches English terms in the directory name and description. A phrase earns three points and a word earns one. Name matches count twice. Ties go to Cross-functional. With no matches we use a mapped source category if available. [Reviewed exceptions](data/stage-review.json) record a replacement and reason. A primary stage helps filtering. Many skills span multiple stages.
+3. **Look for prerequisites.** [The static rules](lens/compat.py) check front matter, declarations, host-specific paths and tool names, script extensions, credential references, runtimes and dependency manifests. Each flag retains its first occurrence. Credential mentions can be examples or warnings. The scanner never checks a credential.
+4. **Triage per environment.** A host-specific marker triggers setup for that host and review for the others. A metadata issue triggers review everywhere. Other signals trigger setup. Review takes precedence. Candidate means no configured marker matched. Absence of a flag is no guarantee of safety, portability or quality.
+
+See [the summary](docs/summary.json) for source and stage counts. The sample is intentionally skewed toward community collections. Some dependencies are described only in external documentation. Instructions and code may change after the pinned revisions.
+
+## Reproduce the report
+
+Python 3.10+ and Git are required. The fetch step uses a fresh directory, downloads pinned files from GitHub and never runs upstream code.
 
 ```sh
 git clone https://github.com/aminreza3303/skill-lens.git
@@ -27,35 +56,15 @@ cd skill-lens
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m lens
-```
-
-Open `~/SkillLens/inventory.html` in your browser. The companion `inventory.json` contains the same rows. Running the command again refreshes these files. To restrict scanning, pass one or more directories explicitly.
-
-```sh
-python -m lens --root ~/.codex/skills --root ~/.agents/skills --out ~/MySkillReport
-```
-
-The default [directory list](lens/inventory.py) covers common agent folders and some plugin caches. Discovery checks the root, one and two levels below it, plus nested browser skills. It skips common vendor paths. A file in a plugin cache does not establish that the plugin is active or authenticated.
-
-**Keep both reports private.** They include descriptions and absolute paths. Scan trusted directories only. The scanner follows skill symlinks, reads YAML metadata from a bounded prefix of each SKILL.md and never launches the skill. Missing or malformed headers fall back to the folder name with a warning. The viewer has no remote scripts or data requests.
-
-## How ranking works
-
-- Resolve aliases to the same path once. Group names case-insensitively and keep each source and description for inspection. Search uses the first nonempty description for a name, even when filtering by source.
-- Match full Unicode tokens from the name and description. Exact names take precedence. Scores still show the underlying ranking rule.
-- Word overlap gives each shared query token one point. BM25 gives rarer terms more weight, saturates repeated terms and adjusts for document length. It uses k₁ = 1.2 and b = 0.75. The source filter changes the corpus and therefore the statistics.
-- Break equal scores by name. A query with no matching words returns no results. The ranker has no synonym expansion, translation or embedding service.
-
-## Test and rebuild
-
-```sh
-python -m lens --demo
+python -m lens.fetch ../skill-inputs
+python -m lens.audit ../skill-inputs
 python -m unittest discover -s tests
-node --test tests/rank.test.js
-node tests/evaluate.js
+git diff --exit-code -- docs/skills.csv docs/skills.json docs/summary.json
+python -m http.server 8080 --bind 127.0.0.1 --directory docs
 ```
 
-The JavaScript checks use Node.js 20+ and the same ranking function as the report. The evaluator prints each expected skill’s rank. A missed result contributes zero to reciprocal rank. The demo build uses only [examples/demo.json](examples/demo.json). A test checks the published HTML against a fresh build and verifies that the example contains no local paths.
+Open [localhost:8080](http://127.0.0.1:8080/). The checked-in files also work without fetching the inputs. Serve the docs directory directly to use the catalog.
 
-[MIT license](LICENSE)
+For a separate private inventory with BM25 ranking, see [local search](SEARCH.md) or [try fictional data](https://aminreza3303.github.io/skill-lens/demo/).
+
+[MIT software license](LICENSE) · [Sources, attribution and data terms](SOURCES.md)

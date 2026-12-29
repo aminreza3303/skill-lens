@@ -1,0 +1,65 @@
+{
+  "skills": 1000,
+  "withCode": 81,
+  "codeFiles": 329,
+  "manifests": 6,
+  "stages": {
+    "Planning": 54,
+    "Build": 302,
+    "Design": 96,
+    "Quality": 174,
+    "Cross-functional": 150,
+    "Growth": 74,
+    "Discovery": 62,
+    "Launch": 32,
+    "Operations": 56
+  },
+  "stageRules": {
+    "source category": 222,
+    "keywords": 494,
+    "no cue": 117,
+    "editorial": 135,
+    "tie": 32
+  },
+  "sources": {
+    "sickn33/agentic-awesome-skills": 639,
+    "anthropics/skills": 19,
+    "affaan-m/ECC": 307,
+    "openai/skills": 35
+  },
+  "hosts": {
+    "claude": {
+      "candidate": 216,
+      "setup": 748,
+      "review": 36
+    },
+    "codex": {
+      "candidate": 216,
+      "setup": 660,
+      "review": 124
+    },
+    "antigravity": {
+      "candidate": 216,
+      "setup": 647,
+      "review": 137
+    }
+  },
+  "allCandidates": 216,
+  "flags": {
+    "Credentials": 414,
+    "Shell": 280,
+    "Node.js": 262,
+    "Python": 244,
+    "Tool declarations": 222,
+    "External tools": 133,
+    "Claude integration": 120,
+    "MCP tools": 113,
+    "Codex integration": 32,
+    "Docker": 15,
+    "PowerShell": 15,
+    "Bun": 6,
+    "Dependency manifest": 5,
+    "Antigravity integration": 4,
+    "TypeScript": 3
+  }
+}

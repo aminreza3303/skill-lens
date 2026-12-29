@@ -1,0 +1,7000 @@
+{
+  "anthropics": {
+    "repo": "anthropics/skills",
+    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "skills": [
+      {
+        "dir": "skills/academy-guide",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/algorithmic-art",
+        "files": [
+          "SKILL.md",
+          "templates/generator_template.js",
+          "templates/viewer.html"
+        ]
+      },
+      {
+        "dir": "skills/brand-guidelines",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/canvas-design",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/claude-api",
+        "files": [
+          "SKILL.md",
+          "shared/evals/report/build-report-lite.mjs",
+          "shared/evals/report/runner-scaffold.mjs",
+          "shared/latency-optimization/latency_probe.py",
+          "shared/preserved-thinking-migration/drop_block_probe.py",
+          "shared/preserved-thinking-migration/prefix_diff.py",
+          "shared/user-profiles/profile_check.py"
+        ]
+      },
+      {
+        "dir": "skills/discernment-nudge",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/doc-coauthoring",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/docx",
+        "files": [
+          "SKILL.md",
+          "scripts/__init__.py",
+          "scripts/accept_changes.py",
+          "scripts/comment.py",
+          "scripts/merge_runs.py",
+          "scripts/office/helpers/__init__.py",
+          "scripts/office/helpers/pptx_chart.py",
+          "scripts/office/helpers/pptx_slide.py",
+          "scripts/office/helpers/pptx_theme.py",
+          "scripts/office/soffice.py",
+          "scripts/office/validate.py",
+          "scripts/office/validators/__init__.py",
+          "scripts/office/validators/base.py",
+          "scripts/office/validators/docx.py",
+          "scripts/office/validators/pptx.py",
+          "scripts/office/validators/redlining.py"
+        ]
+      },
+      {
+        "dir": "skills/frontend-design",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/internal-comms",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/mcp-builder",
+        "files": [
+          "SKILL.md",
+          "scripts/connections.py",
+          "scripts/evaluation.py",
+          "scripts/requirements.txt"
+        ]
+      },
+      {
+        "dir": "skills/pdf",
+        "files": [
+          "SKILL.md",
+          "scripts/check_bounding_boxes.py",
+          "scripts/check_fillable_fields.py",
+          "scripts/convert_pdf_to_images.py",
+          "scripts/create_validation_image.py",
+          "scripts/extract_form_field_info.py",
+          "scripts/extract_form_structure.py",
+          "scripts/fill_fillable_fields.py",
+          "scripts/fill_pdf_form_with_annotations.py"
+        ]
+      },
+      {
+        "dir": "skills/pptx",
+        "files": [
+          "SKILL.md",
+          "scripts/__init__.py",
+          "scripts/add_slide.py",
+          "scripts/apply_theme.js",
+          "scripts/clean.py",
+          "scripts/office/helpers/__init__.py",
+          "scripts/office/helpers/pptx_chart.py",
+          "scripts/office/helpers/pptx_slide.py",
+          "scripts/office/helpers/pptx_theme.py",
+          "scripts/office/soffice.py",
+          "scripts/office/validate.py",
+          "scripts/office/validators/__init__.py",
+          "scripts/office/validators/base.py",
+          "scripts/office/validators/docx.py",
+          "scripts/office/validators/pptx.py",
+          "scripts/office/validators/redlining.py",
+          "scripts/slide_text.py",
+          "scripts/thumbnail.py"
+        ]
+      },
+      {
+        "dir": "skills/skill-creator",
+        "files": [
+          "SKILL.md",
+          "assets/eval_review.html",
+          "eval-viewer/generate_review.py",
+          "eval-viewer/viewer.html",
+          "scripts/__init__.py",
+          "scripts/aggregate_benchmark.py",
+          "scripts/generate_report.py",
+          "scripts/improve_description.py",
+          "scripts/package_skill.py",
+          "scripts/quick_validate.py",
+          "scripts/run_eval.py",
+          "scripts/run_loop.py",
+          "scripts/utils.py"
+        ]
+      },
+      {
+        "dir": "skills/slack-gif-creator",
+        "files": [
+          "SKILL.md",
+          "core/easing.py",
+          "core/frame_composer.py",
+          "core/gif_builder.py",
+          "core/validators.py",
+          "requirements.txt"
+        ]
+      },
+      {
+        "dir": "skills/theme-factory",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/web-artifacts-builder",
+        "files": [
+          "SKILL.md",
+          "scripts/bundle-artifact.sh",
+          "scripts/init-artifact.sh"
+        ]
+      },
+      {
+        "dir": "skills/webapp-testing",
+        "files": [
+          "SKILL.md",
+          "examples/console_logging.py",
+          "examples/element_discovery.py",
+          "examples/static_html_automation.py",
+          "scripts/with_server.py"
+        ]
+      },
+      {
+        "dir": "skills/xlsx",
+        "files": [
+          "SKILL.md",
+          "scripts/office/helpers/__init__.py",
+          "scripts/office/helpers/pptx_chart.py",
+          "scripts/office/helpers/pptx_slide.py",
+          "scripts/office/helpers/pptx_theme.py",
+          "scripts/office/soffice.py",
+          "scripts/office/validate.py",
+          "scripts/office/validators/__init__.py",
+          "scripts/office/validators/base.py",
+          "scripts/office/validators/docx.py",
+          "scripts/office/validators/pptx.py",
+          "scripts/office/validators/redlining.py",
+          "scripts/recalc.py"
+        ]
+      }
+    ]
+  },
+  "openai": {
+    "repo": "openai/skills",
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "skills": [
+      {
+        "dir": "skills/.curated/aspnet-core",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/chatgpt-apps",
+        "files": [
+          "SKILL.md",
+          "scripts/scaffold_node_ext_apps.mjs"
+        ]
+      },
+      {
+        "dir": "skills/.curated/cli-creator",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/cloudflare-deploy",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/define-goal",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/figma-code-connect-components",
+        "files": [
+          "SKILL.md",
+          "scripts/normalize_node_id.py"
+        ]
+      },
+      {
+        "dir": "skills/.curated/figma-create-design-system-rules",
+        "files": [
+          "SKILL.md",
+          "scripts/check_agents_md.sh"
+        ]
+      },
+      {
+        "dir": "skills/.curated/figma-create-new-file",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/figma-generate-design",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/figma-generate-library",
+        "files": [
+          "SKILL.md",
+          "scripts/bindVariablesToComponent.js",
+          "scripts/cleanupOrphans.js",
+          "scripts/createComponentWithVariants.js",
+          "scripts/createDocumentationPage.js",
+          "scripts/createSemanticTokens.js",
+          "scripts/createVariableCollection.js",
+          "scripts/inspectFileStructure.js",
+          "scripts/rehydrateState.js",
+          "scripts/validateCreation.js"
+        ]
+      },
+      {
+        "dir": "skills/.curated/figma-implement-design",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/figma-use",
+        "files": [
+          "SKILL.md",
+          "references/plugin-api-standalone.d.ts"
+        ]
+      },
+      {
+        "dir": "skills/.curated/figma",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/gh-address-comments",
+        "files": [
+          "SKILL.md",
+          "scripts/fetch_comments.py"
+        ]
+      },
+      {
+        "dir": "skills/.curated/gh-fix-ci",
+        "files": [
+          "SKILL.md",
+          "scripts/inspect_pr_checks.py"
+        ]
+      },
+      {
+        "dir": "skills/.curated/hatch-pet",
+        "files": [
+          "SKILL.md",
+          "scripts/compose_atlas.py",
+          "scripts/derive_running_left_from_running_right.py",
+          "scripts/extract_strip_frames.py",
+          "scripts/inspect_frames.py",
+          "scripts/make_contact_sheet.py",
+          "scripts/prepare_pet_run.py",
+          "scripts/render_animation_previews.py",
+          "scripts/validate_atlas.py"
+        ]
+      },
+      {
+        "dir": "skills/.curated/jupyter-notebook",
+        "files": [
+          "SKILL.md",
+          "assets/experiment-template.ipynb",
+          "assets/tutorial-template.ipynb",
+          "scripts/new_notebook.py"
+        ]
+      },
+      {
+        "dir": "skills/.curated/linear",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/migrate-to-codex",
+        "files": [
+          "SKILL.md",
+          "scripts/cli.py",
+          "scripts/migrate/__init__.py",
+          "scripts/migrate/agents.py",
+          "scripts/migrate/codex_config.py",
+          "scripts/migrate/common.py",
+          "scripts/migrate/hooks.py",
+          "scripts/migrate/instructions.py",
+          "scripts/migrate/mcps.py",
+          "scripts/migrate/plugins.py",
+          "scripts/migrate/settings.py",
+          "scripts/migrate/skills.py",
+          "scripts/migrate-to-codex.py",
+          "scripts/utils/__init__.py",
+          "scripts/utils/scan.py",
+          "scripts/utils/util.py"
+        ]
+      },
+      {
+        "dir": "skills/.curated/netlify-deploy",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/notion-knowledge-capture",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/notion-meeting-intelligence",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/notion-research-documentation",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/notion-spec-to-implementation",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/openai-docs",
+        "files": [
+          "SKILL.md",
+          "scripts/fetch-codex-manual.mjs",
+          "scripts/resolve-latest-model-info.js"
+        ]
+      },
+      {
+        "dir": "skills/.curated/playwright-interactive",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/playwright",
+        "files": [
+          "SKILL.md",
+          "scripts/playwright_cli.sh"
+        ]
+      },
+      {
+        "dir": "skills/.curated/render-deploy",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/screenshot",
+        "files": [
+          "SKILL.md",
+          "scripts/ensure_macos_permissions.sh",
+          "scripts/macos_display_info.swift",
+          "scripts/macos_permissions.swift",
+          "scripts/macos_window_info.swift",
+          "scripts/take_screenshot.ps1",
+          "scripts/take_screenshot.py"
+        ]
+      },
+      {
+        "dir": "skills/.curated/sentry",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/speech",
+        "files": [
+          "SKILL.md",
+          "scripts/text_to_speech.py"
+        ]
+      },
+      {
+        "dir": "skills/.curated/transcribe",
+        "files": [
+          "SKILL.md",
+          "scripts/transcribe_diarize.py"
+        ]
+      },
+      {
+        "dir": "skills/.curated/vercel-deploy",
+        "files": [
+          "SKILL.md",
+          "scripts/deploy.sh"
+        ]
+      },
+      {
+        "dir": "skills/.curated/winui-app",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/.curated/yeet",
+        "files": [
+          "SKILL.md"
+        ]
+      }
+    ]
+  },
+  "ecc": {
+    "repo": "affaan-m/ECC",
+    "commit": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34",
+    "skills": [
+      {
+        "dir": "skills/accessibility",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/agent-architecture-audit",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/agent-eval",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/agent-harness-construction",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/agent-introspection-debugging",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/agent-payment-x402",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/agent-runtime-gateway-smoke-test",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/agent-self-evaluation",
+        "files": [
+          "SKILL.md",
+          "scripts/evaluate.py"
+        ]
+      },
+      {
+        "dir": "skills/agent-sort",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/agentic-engineering",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/agentic-os",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ai-first-engineering",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ai-regression-testing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/android-clean-architecture",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/angular-developer",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/api-connector-builder",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/api-design",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/architecture-decision-records",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/article-writing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/automation-audit-ops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/autonomous-agent-harness",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/autonomous-loops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/backend-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/benchmark-methodology",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/benchmark-optimization-loop",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/benchmark",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/bengali-nlp",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/blender-motion-state-inspection",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/blueprint",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/brand-discovery",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/brand-voice",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/brownfield-retrospective",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/browser-qa",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/bun-runtime",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/canary-watch",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/carrier-relationship-management",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/change-impact",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/cisco-ios-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ck",
+        "files": [
+          "SKILL.md",
+          "commands/forget.mjs",
+          "commands/info.mjs",
+          "commands/init.mjs",
+          "commands/list.mjs",
+          "commands/migrate.mjs",
+          "commands/resume.mjs",
+          "commands/save.mjs",
+          "commands/shared.mjs",
+          "hooks/session-start.mjs"
+        ]
+      },
+      {
+        "dir": "skills/click-path-audit",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/clickhouse-io",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/code-tour",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/codebase-onboarding",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/coding-standards",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/competitive-platform-analysis",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/competitive-report-structure",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/compose-multiplatform-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/config-gc",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/configure-ecc",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/connections-optimizer",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/content-engine",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/content-hash-cache-pattern",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/context-and-decisions",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/context-budget",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/continuous-agent-loop",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/continuous-learning-v2",
+        "files": [
+          "SKILL.md",
+          "agents/observer-loop.sh",
+          "agents/session-guardian.sh",
+          "agents/start-observer.sh",
+          "hooks/observe.sh",
+          "scripts/detect-project.sh",
+          "scripts/instinct-cli.py",
+          "scripts/lib/homunculus-dir.sh",
+          "scripts/migrate-homunculus.sh",
+          "scripts/test_parse_instinct.py"
+        ]
+      },
+      {
+        "dir": "skills/continuous-learning",
+        "files": [
+          "SKILL.md",
+          "evaluate-session.sh"
+        ]
+      },
+      {
+        "dir": "skills/contract-first",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/conventional-commit-review",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/cost-aware-llm-pipeline",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/cost-tracking",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/council-multi-model",
+        "files": [
+          "SKILL.md",
+          "scripts/review-with-codex.js"
+        ]
+      },
+      {
+        "dir": "skills/council",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/counterparty-channel-discipline",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/cpp-coding-standards",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/cpp-testing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/crosspost",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/csharp-testing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/customer-billing-ops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/dart-flutter-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/dashboard-builder",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/data-scraper-agent",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/data-throughput-accelerator",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/database-migrations",
+        "files": [
+          "SKILL.md",
+          "examples/postgres-add-column.sql",
+          "examples/postgres-column-rename.sql"
+        ]
+      },
+      {
+        "dir": "skills/deep-research",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/deepseek-harness-setup",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/delivery-gate",
+        "files": [
+          "SKILL.md",
+          "hooks/quality-gate.py"
+        ]
+      },
+      {
+        "dir": "skills/deployment-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/design-system",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/dev-team",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/devfleet",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/django-celery",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/django-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/django-tdd",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/django-verification",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/dmux-workflows",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/docker-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/docs-governance",
+        "files": [
+          "SKILL.md",
+          "scripts/audit-docs.py",
+          "scripts/markdown_links.py",
+          "scripts/module_audit.py"
+        ]
+      },
+      {
+        "dir": "skills/documentation-lookup",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/dotnet-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/dynamic-workflow-mode",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/e2e-testing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ecc-contribution-review",
+        "files": [
+          "SKILL.md",
+          "scripts/compile_contribution_review.py",
+          "scripts/contribution_review_validation.py",
+          "tests/record_security_evidence.py",
+          "tests/test_compile_contribution_review.py",
+          "tests/test_packet_review_fixes.py",
+          "tests/test_review_regressions.py",
+          "tests/test_security_evidence.py",
+          "tests/test_security_regression.py",
+          "tests/test_validation_findings.py"
+        ]
+      },
+      {
+        "dir": "skills/ecc-guide",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ecc-recipes",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ecc-tools-cost-audit",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/email-ops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/energy-procurement",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/enterprise-agent-ops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/error-handling",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/esign-field-placement",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/eval-harness",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/evm-token-decimals",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/exa-search",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/fal-ai-media",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/fastapi-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/finance-billing-ops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/flox-environments",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/flutter-dart-code-review",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/foundation-models-on-device",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/frontend-a11y",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/frontend-design-direction",
+        "files": [
+          "SKILL.md",
+          "scripts/check-evidence.js"
+        ]
+      },
+      {
+        "dir": "skills/frontend-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/frontend-slides",
+        "files": [
+          "SKILL.md",
+          "scripts/export-pdf.sh",
+          "scripts/extract-pptx.py",
+          "viewport-base.css"
+        ]
+      },
+      {
+        "dir": "skills/fsharp-testing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/gan-style-harness",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/gateguard",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/generating-python-installer",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/git-workflow",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/github-ops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/godot-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/godot-testing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/golang-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/golang-testing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/google-workspace-ops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/growth-log",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/hermes-imports",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/hexagonal-architecture",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/homelab-network-readiness",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/homelab-network-setup",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/homelab-pihole-dns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/homelab-vlan-segmentation",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/homelab-wireguard-vpn",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/hookify-rules",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/i18n-sync",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/inherit-legacy-style",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/intent-driven-development",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/inventory-demand-planning",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/investor-materials",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/investor-outreach",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ios-icon-gen",
+        "files": [
+          "SKILL.md",
+          "scripts/generate_icons.swift",
+          "scripts/iconify_gen.sh"
+        ]
+      },
+      {
+        "dir": "skills/issue-review",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/iterative-retrieval",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ito-baskets",
+        "files": [
+          "SKILL.md",
+          "scripts/ito-baskets.js"
+        ]
+      },
+      {
+        "dir": "skills/ito-compute",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ito-inference",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ito-training",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/java-coding-standards",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/jira-integration",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/jpa-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/knowledge-ops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/kotlin-coroutines-flows",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/kotlin-exposed-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/kotlin-ktor-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/kotlin-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/kotlin-testing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/kubernetes-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/laravel-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/laravel-plugin-discovery",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/laravel-tdd",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/laravel-verification",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/latency-critical-systems",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/lead-intelligence",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/leanrea",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/liquid-glass-design",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/living-docs-governance",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/logistics-exception-management",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/loop-design-check",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/mailtrap-email-integration",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/make-interfaces-feel-better",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/manim-video",
+        "files": [
+          "SKILL.md",
+          "assets/network_graph_scene.py"
+        ]
+      },
+      {
+        "dir": "skills/market-research",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/marketing-campaign",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/master-agreement-generator",
+        "files": [
+          "SKILL.md",
+          "scripts/build-agreement.js"
+        ]
+      },
+      {
+        "dir": "skills/mcp-dependency-review",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/mcp-server-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/messages-ops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/metric-reconciliation",
+        "files": [
+          "SKILL.md",
+          "scripts/bridge_check.py"
+        ]
+      },
+      {
+        "dir": "skills/ml-adoption-playbook",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/mle-workflow",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/module-governance",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/module-regression",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/motion-advanced",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/motion-foundations",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/motion-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/mybatis-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/mysql-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/nanoclaw-repl",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/nasiko-control-plane",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/nestjs-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/netmiko-ssh-automation",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/network-bgp-diagnostics",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/network-config-validation",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/nextjs-turbopack",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/nodejs-keccak256",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/nutrient-document-processing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/nuxt4-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/openclaw-persona-forge",
+        "files": [
+          "SKILL.md",
+          "gacha.py",
+          "gacha.sh"
+        ]
+      },
+      {
+        "dir": "skills/opensource-pipeline",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/operator-approval-loop",
+        "files": [
+          "SKILL.md",
+          "references/approval-ledger.sql",
+          "references/approval_claims.py"
+        ]
+      },
+      {
+        "dir": "skills/orch-add-feature",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/orch-build-mvp",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/orch-change-feature",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/orch-fix-defect",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/orch-pipeline",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/orch-refine-code",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/parallel-execution-optimizer",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/perl-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/perl-testing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/plan-canvas",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/plan-orchestrate",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/plankton-code-quality",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/platform-factory",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/postgres-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/prediction-market-oracle-research",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/prediction-market-risk-review",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/prisma-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/product-capability",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/product-lens",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/production-audit",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/production-scheduling",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/project-flow-ops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/prompt-caching-strategy",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/prompt-optimizer",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/python-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/python-testing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/pytorch-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/quality-nonconformance",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/quarkus-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/quarkus-tdd",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/quarkus-verification",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/rails-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ralphinho-rfc-pipeline",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/react-native-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/react-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/react-performance",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/react-testing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/recsys-pipeline-architect",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/recursive-decision-ledger",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/redis-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/regex-vs-llm-structured-text",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/remotion-video-creation",
+        "files": [
+          "SKILL.md",
+          "rules/assets/charts-bar-chart.tsx",
+          "rules/assets/text-animations-typewriter.tsx",
+          "rules/assets/text-animations-word-highlight.tsx"
+        ]
+      },
+      {
+        "dir": "skills/repo-scan",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/research-ops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/returns-reverse-logistics",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/roundhouse-x402",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/rules-distill",
+        "files": [
+          "SKILL.md",
+          "scripts/scan-rules.sh",
+          "scripts/scan-skills.sh"
+        ]
+      },
+      {
+        "dir": "skills/rust-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/rust-testing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/safety-guard",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/santa-method",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/scientific-db-openalex-database",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/scientific-db-pubmed-database",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/scientific-db-uspto-database",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/scientific-pkg-gget",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/scientific-thinking-literature-review",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/scientific-thinking-scholar-evaluation",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/search-first",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/seo",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/short-video-distribution",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/skill-comply",
+        "files": [
+          "SKILL.md",
+          "pyproject.toml",
+          "scripts/__init__.py",
+          "scripts/classifier.py",
+          "scripts/grader.py",
+          "scripts/parser.py",
+          "scripts/report.py",
+          "scripts/run.py",
+          "scripts/runner.py",
+          "scripts/scenario_generator.py",
+          "scripts/spec_generator.py",
+          "scripts/utils.py",
+          "tests/test_allowed_tools.py",
+          "tests/test_classifier.py",
+          "tests/test_cli_controls.py",
+          "tests/test_fixture_boundaries.py",
+          "tests/test_gen_timeout.py",
+          "tests/test_grader.py",
+          "tests/test_parser.py",
+          "tests/test_runner.py",
+          "tests/test_spec_reuse.py",
+          "tests/test_utf8.py"
+        ]
+      },
+      {
+        "dir": "skills/skill-host-compat",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/skill-scout",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/skill-stocktake",
+        "files": [
+          "SKILL.md",
+          "scripts/quick-diff.sh",
+          "scripts/save-results.sh",
+          "scripts/scan.sh"
+        ]
+      },
+      {
+        "dir": "skills/social-graph-ranker",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/social-publisher",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/springboot-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/springboot-tdd",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/springboot-verification",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/story-lifecycle",
+        "files": [
+          "SKILL.md",
+          "scripts/ledger.js"
+        ]
+      },
+      {
+        "dir": "skills/strategic-compact",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/swift-actor-persistence",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/swift-concurrency-6-2",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/swift-protocol-di-testing",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/swiftui-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/taste-application",
+        "files": [
+          "SKILL.md",
+          "scripts/apply.py",
+          "scripts/blender_prop.py",
+          "scripts/distill.py",
+          "scripts/falapi.py",
+          "scripts/forge.py",
+          "scripts/mint.py",
+          "scripts/mint3d.py",
+          "scripts/pipeline.py",
+          "scripts/pyproject.toml",
+          "scripts/requirements.txt",
+          "scripts/resolve_ingest.py",
+          "scripts/taste/__init__.py",
+          "scripts/taste/assemble.py",
+          "scripts/taste/cadence.py",
+          "scripts/taste/falapi.py",
+          "scripts/taste/frames.py",
+          "scripts/taste/grade.py",
+          "scripts/taste/pack.py",
+          "scripts/taste/plates.py",
+          "scripts/taste/render3d.py",
+          "scripts/taste/resolve.py",
+          "scripts/taste/timeline.py",
+          "scripts/tasteforge/__init__.py",
+          "scripts/tasteforge/__main__.py",
+          "scripts/tasteforge/apply.py",
+          "scripts/tasteforge/assets.py",
+          "scripts/tasteforge/cli.py",
+          "scripts/tasteforge/contract.py",
+          "scripts/tasteforge/distill.py",
+          "scripts/tasteforge/export.py",
+          "scripts/tasteforge/integration.py",
+          "scripts/tasteforge/interview.py",
+          "scripts/tasteforge/media/__init__.py",
+          "scripts/tasteforge/media/capcut.py",
+          "scripts/tasteforge/media/common.py",
+          "scripts/tasteforge/media/glitch.py",
+          "scripts/tasteforge/media/manim_geo.py",
+          "scripts/tasteforge/media/stills.py",
+          "scripts/tasteforge/pack.py",
+          "scripts/tasteforge/provenance.py",
+          "scripts/tasteforge/providers.py",
+          "scripts/tasteforge/resolve.py",
+          "scripts/tasteforge/schema.py",
+          "scripts/tasteforge/timeline.py",
+          "scripts/tasteforge/workflow.py",
+          "scripts/verify.py",
+          "scripts/workflow_graphs.py",
+          "tests/test_apply.py",
+          "tests/test_assets.py",
+          "tests/test_cli.py",
+          "tests/test_distill.py",
+          "tests/test_integration.py",
+          "tests/test_interview.py",
+          "tests/test_media_utilities.py",
+          "tests/test_multimodal_contract.py",
+          "tests/test_multimodal_workflow.py",
+          "tests/test_offline_fixture.py",
+          "tests/test_pack.py",
+          "tests/test_provenance.py",
+          "tests/test_providers.py",
+          "tests/test_resolve.py",
+          "tests/test_schema.py",
+          "tests/test_timeline_export.py"
+        ]
+      },
+      {
+        "dir": "skills/taste-distillation",
+        "files": [
+          "SKILL.md",
+          "scripts/distill.py",
+          "scripts/mint.py",
+          "scripts/requirements.txt",
+          "scripts/taste/__init__.py",
+          "scripts/taste/assemble.py",
+          "scripts/taste/cadence.py",
+          "scripts/taste/falapi.py",
+          "scripts/taste/frames.py",
+          "scripts/taste/grade.py",
+          "scripts/taste/pack.py",
+          "scripts/taste/plates.py",
+          "scripts/taste/render3d.py",
+          "scripts/taste/timeline.py"
+        ]
+      },
+      {
+        "dir": "skills/taste",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/tasteforge-video",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/tdd-workflow",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/team-agent-orchestration",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/team-builder",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/terminal-opener",
+        "files": [
+          "SKILL.md",
+          "scripts/open-terminal.js"
+        ]
+      },
+      {
+        "dir": "skills/terminal-ops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/terraform-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/test-collaboration",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/tinystruct-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/token-budget-advisor",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/token-card",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/typescript-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ui-canvas",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ui-demo",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/ui-to-vue",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/uncloud",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/unified-memory",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/unified-notifications-ops",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/verification-loop",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/video-editing",
+        "files": [
+          "SKILL.md",
+          "assets/fusion/ito-production-v1/install_ito_production_v1.lua",
+          "assets/fusion/ito-v28/install_ito_v28.lua"
+        ]
+      },
+      {
+        "dir": "skills/videodb",
+        "files": [
+          "SKILL.md",
+          "scripts/ws_listener.py"
+        ]
+      },
+      {
+        "dir": "skills/visa-doc-translate",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/vite-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/vue-patterns",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/web-perimeter-owasp-2025-audit",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/windows-desktop-e2e",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/workspace-surface-audit",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/x-api",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "dir": "skills/yoruba-localization-testing",
+        "files": [
+          "SKILL.md",
+          "examples/localization.mjs",
+          "examples/localization.test.mjs"
+        ]
+      }
+    ]
+  },
+  "sickn33": {
+    "repo": "sickn33/agentic-awesome-skills",
+    "commit": "59dcd9ffad12a0b5e52a708f90e5a9de94aa04a8",
+    "skills": [
+      {
+        "dir": "skills/ios-debugger-agent",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/chatexport-need-miner",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/voice-agents",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "ai-agents"
+      },
+      {
+        "dir": "skills/ux-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/draft-my-comments",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "social-media"
+      },
+      {
+        "dir": "skills/tmux",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/codebase-audit-pre-push",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/ddd-context-mapping",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/ui-design",
+        "files": [
+          "SKILL.md",
+          "scripts/color.py"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/remotion-upgrade",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/wcag-audit-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "accessibility"
+      },
+      {
+        "dir": "skills/since-cutoff",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/dsh-deepread",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/improve-codebase-architecture",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/app-lifecycle",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/python-testing-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/sse-reconnect-replay-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/text-translator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/technical-change-tracker",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/sharp-coder",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/s3-multipart-checksum-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "cloud"
+      },
+      {
+        "dir": "skills/development",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/safari-extension-expert",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/rds-pg14-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "cloud"
+      },
+      {
+        "dir": "skills/lemmaly",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/web-review",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/marketing-ideas",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/logic-diff",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/aws-skills",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "cloud"
+      },
+      {
+        "dir": "skills/orchestrate-batch-refactor",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/webrouter-research",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/asset-it-management",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "operations"
+      },
+      {
+        "dir": "skills/hig-components-search",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/uxkin-research",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/boring-marketing-long-form-article",
+        "files": [
+          "SKILL.md",
+          "scripts/scan.py"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/moatmri",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/premium-3d-website",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/tool-design",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "ai-agents"
+      },
+      {
+        "dir": "skills/ai-ml",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "ai-ml"
+      },
+      {
+        "dir": "skills/bagit-declaration-encoding-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/messageformat2-variable-contract-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/show-the-change",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/wiki-qa",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/notification-reminder-hub",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "productivity"
+      },
+      {
+        "dir": "skills/research-dataset-discovery",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/review-response-generator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "customer-support"
+      },
+      {
+        "dir": "skills/arcmira-find-quotes",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/headline-psychologist",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/tech-writing-proofread",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/infracircle",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "cloud"
+      },
+      {
+        "dir": "skills/affectui",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/http-304-cache-freshening-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/epub-accessibility-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "accessibility"
+      },
+      {
+        "dir": "skills/linear-claude-skill",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/unslop",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/define-my-content-pillars",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "social-media"
+      },
+      {
+        "dir": "skills/squirrel",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/incident-management",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "reliability"
+      },
+      {
+        "dir": "skills/image-alt-tag-generator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "accessibility"
+      },
+      {
+        "dir": "skills/people-data",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "sales"
+      },
+      {
+        "dir": "skills/ai-cli-doctor",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/gpu-rental-budget",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "cloud"
+      },
+      {
+        "dir": "skills/dotnet-backend-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "backend"
+      },
+      {
+        "dir": "skills/pakistan-payments-stack",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "api-integration"
+      },
+      {
+        "dir": "skills/oneroster-csv-validator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/pagespeed-enhancer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/reports-analytics",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "analytics"
+      },
+      {
+        "dir": "skills/c4-code",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/odoo-migration-helper",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/git-commit-message",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "version-control"
+      },
+      {
+        "dir": "skills/duckdb-analytics",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "database"
+      },
+      {
+        "dir": "skills/tus-upload-offset-recovery-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/internal-comms-community",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "communication"
+      },
+      {
+        "dir": "skills/changelog-entry",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/dora-metrics",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "devops"
+      },
+      {
+        "dir": "skills/remotion-saas",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/ai-faq-creator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/ui-review",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/test-harness",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/uxui-principles",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/browser-dst-fold-check",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/cloudflare-workers-expert",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "cloud"
+      },
+      {
+        "dir": "skills/x402-wire-watch",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/pricing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/crossframe",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "productivity"
+      },
+      {
+        "dir": "skills/git-name-status-path-parsing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "version-control"
+      },
+      {
+        "dir": "skills/pr-merge-champion",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "version-control"
+      },
+      {
+        "dir": "skills/design-token-contrast",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "accessibility"
+      },
+      {
+        "dir": "skills/projects-work-management",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/perq",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/mobbin",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/error-detective",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/weather-data-reproducibility",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/runbook-creation",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/track-management",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/wikivectors",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/workflow-yylo",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "knowledge-management"
+      },
+      {
+        "dir": "skills/boring-marketing-brand-voice",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/blitz-copy",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/product-engineering-start-here",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/production-runtime-certification",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "devops"
+      },
+      {
+        "dir": "skills/windows-shell-reliability",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/weather-data-lifecycle-management",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/screen-reader-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "accessibility"
+      },
+      {
+        "dir": "skills/evaluation",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-evaluation"
+      },
+      {
+        "dir": "skills/odoo-xml-views-builder",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/error-diagnostics-error-analysis",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/gemlatch-delegate",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-orchestration"
+      },
+      {
+        "dir": "skills/read-all-adrs",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/api-contract-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/crossframe-suite",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "productivity"
+      },
+      {
+        "dir": "skills/scarcity-urgency-psychologist",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/xdg-desktop-entry-exec-contract-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "operations"
+      },
+      {
+        "dir": "skills/api-rate-limit-handler",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "api-integration"
+      },
+      {
+        "dir": "skills/hig-technologies",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/ai-loop",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/prometheus-alert-rule-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "reliability"
+      },
+      {
+        "dir": "skills/ddd-strategic-design",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/arrowspace",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/helium-mcp",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/crossframe-dialogue",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/understand-customers",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/story-bible-continuity",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/ask-matt",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/odoo-module-developer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/web-design-system",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/market-segments",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/angular",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/prompt-engineering",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/vscode-extension-guide-en",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/andrej-karpathy",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/bulletmind",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "knowledge-management"
+      },
+      {
+        "dir": "skills/impression-to-click-ratio-calculator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "analytics"
+      },
+      {
+        "dir": "skills/dotnet-backend",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "backend"
+      },
+      {
+        "dir": "skills/growth-loops",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/phase-gated-debugging",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/react-best-practices",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/xdg-mime-default-handler-resolution-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "operations"
+      },
+      {
+        "dir": "skills/openapi-spec-generation",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/domain-name-finder",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/react-nextjs-development",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/diff-marketing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/board-governance",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/tdd",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/shark",
+        "files": [
+          "SKILL.md",
+          "scripts/shark.py"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/ime-composition-form-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/multi-agent-task-orchestrator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-orchestration"
+      },
+      {
+        "dir": "skills/yann-lecun-tecnico",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "ai-ml"
+      },
+      {
+        "dir": "skills/kubernetes-crd-storage-version-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "containers"
+      },
+      {
+        "dir": "skills/bug-hunt-swarm",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/astro",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/odoo-performance-tuner",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/github",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "version-control"
+      },
+      {
+        "dir": "skills/epistemic-claim-hygiene",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/receipts",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/xdg-dbus-activation-identity-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "operations"
+      },
+      {
+        "dir": "skills/boring-marketing-first-screen-check",
+        "files": [
+          "SKILL.md",
+          "scripts/page_facts.py"
+        ],
+        "category": "conversion-optimization"
+      },
+      {
+        "dir": "skills/readme",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/brendangregg-use-tsa",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/angular-state-management",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/cockney",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/bug-hunter",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/stitch-design-taste",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/backend-architect",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/work-humanizer",
+        "files": [
+          "SKILL.md",
+          "check.py"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/xdg-desktop-id-precedence-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "operations"
+      },
+      {
+        "dir": "skills/copywriting-psychologist",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/document-management-system",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "knowledge-management"
+      },
+      {
+        "dir": "skills/advanced-analytics-dashboard",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "analytics"
+      },
+      {
+        "dir": "skills/meeting-notes",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "communication"
+      },
+      {
+        "dir": "skills/stir-check",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/sveltekit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/csvw-metadata-contract-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/crossframe-casebook",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "knowledge-management"
+      },
+      {
+        "dir": "skills/papers-skill",
+        "files": [
+          "SKILL.md",
+          "scripts/papers.py"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/shadcn",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/git-lfs-pointer-payload-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "version-control"
+      },
+      {
+        "dir": "skills/hig-components-content",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/constraint-driven-development",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/cross-platform-contract-propagation-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/value-proposition",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/design-spells",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/difftorule",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/remotion-studio",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/events-activities",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/research-prompt",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/landing-page",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/pypict-skill",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/web-design-guidelines",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/convex",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "backend"
+      },
+      {
+        "dir": "skills/api-documentation",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/agent-qa-result-triage",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/wordpress-theme-development",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/searchapi-search-mcp",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/http-content-digest-verification",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/outreachgenie-list-audit",
+        "files": [
+          "SKILL.md",
+          "scripts/audit.py",
+          "scripts/test_audit.py"
+        ],
+        "category": "sales"
+      },
+      {
+        "dir": "skills/temporal-golang-pro",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "backend"
+      },
+      {
+        "dir": "skills/documentation",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/readability-enhancer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/youtube-sponsor-discovery",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/00-andruia-consultant",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/crossframe-essay",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/skeleton-first",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/crossframe-notebook",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "knowledge-management"
+      },
+      {
+        "dir": "skills/swiftui-ui-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mobile"
+      },
+      {
+        "dir": "skills/industrial-brutalist-ui",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/xdg-icon-theme-fallback-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "operations"
+      },
+      {
+        "dir": "skills/codebase-aware-ui-prompts",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/global-chat-agent-discovery",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mcp"
+      },
+      {
+        "dir": "skills/brooks-review",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/effective-agent-skills",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/ios-flows",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/to-prd",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/skill-router",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/geo-prospect",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "sales"
+      },
+      {
+        "dir": "skills/skill-check",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/ai-md",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/saas-mvp-launcher",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/documentation-generation-doc-generate",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/xiaohongshu-content-strategist",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "social-media"
+      },
+      {
+        "dir": "skills/sales-enablement",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "sales"
+      },
+      {
+        "dir": "skills/yann-lecun-filosofia",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "ai-ml"
+      },
+      {
+        "dir": "skills/lambda-lang",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-orchestration"
+      },
+      {
+        "dir": "skills/skill-optimizer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/closed-loop-delivery",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/faf-expert",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/email-issue-fixer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/android_ui_verification",
+        "files": [
+          "SKILL.md",
+          "scripts/verify_ui.sh"
+        ],
+        "category": "test-automation"
+      },
+      {
+        "dir": "skills/kubernetes-pdb-eviction-feasibility-review",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "containers"
+      },
+      {
+        "dir": "skills/internal-communication",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "communication"
+      },
+      {
+        "dir": "skills/odoo-docker-deployment",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "containers"
+      },
+      {
+        "dir": "skills/prompt-engineer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/microservices-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/hig-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/terraform-provider-lock-platform-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "cloud"
+      },
+      {
+        "dir": "skills/outdated-advice-check",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/design-how-token-mapping",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/invariant-guard",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/team-calendar",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "productivity"
+      },
+      {
+        "dir": "skills/react-native-skills",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mobile"
+      },
+      {
+        "dir": "skills/readability-score-calculator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/kpi-tracker",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "analytics"
+      },
+      {
+        "dir": "skills/nodejs-backend-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "backend"
+      },
+      {
+        "dir": "skills/before-you-build",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/decision-navigator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "productivity"
+      },
+      {
+        "dir": "skills/delegate-setup",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-orchestration"
+      },
+      {
+        "dir": "skills/cross-source-metric-reconciliation",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "analytics"
+      },
+      {
+        "dir": "skills/onnx-opset-compatibility-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "ai-ml"
+      },
+      {
+        "dir": "skills/selector",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/multi-agent-architect",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-orchestration"
+      },
+      {
+        "dir": "skills/product-decision-agent",
+        "files": [
+          "SKILL.md",
+          "scripts/quality_gate.py",
+          "scripts/test_quality_gate.py"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/pi-web-search",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/grill-with-docs",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "productivity"
+      },
+      {
+        "dir": "skills/vibe-code-auditor",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/wp-acf-to-blocks",
+        "files": [
+          "SKILL.md",
+          "scripts/scan-acf.mjs"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/social-media-setup",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "social-media"
+      },
+      {
+        "dir": "skills/product-analytics",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "analytics"
+      },
+      {
+        "dir": "skills/atelier-ui",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/sankhya-dashboard-html-jsp-custom-best-pratices",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/unicode-grapheme-limit-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/boring-marketing-audience-research",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/observability-cloud-planning",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "reliability"
+      },
+      {
+        "dir": "skills/a2a-card-lint",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "ai-agents"
+      },
+      {
+        "dir": "skills/obsidian-clipper-template-creator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "knowledge-management"
+      },
+      {
+        "dir": "skills/market-validator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/http-cache-age-calculation-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/code-review-gate",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/hermes-rubric-assessment-gate",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-evaluation"
+      },
+      {
+        "dir": "skills/knowledge-base",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "knowledge-management"
+      },
+      {
+        "dir": "skills/linux-troubleshooting",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "operations"
+      },
+      {
+        "dir": "skills/ctr-predictor",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "analytics"
+      },
+      {
+        "dir": "skills/http-vary-variant-selection-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/ios-review",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/brand-perception-psychologist",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/error-diagnostics-error-trace",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "reliability"
+      },
+      {
+        "dir": "skills/ii-commons",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/price-psychology-strategist",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/to-issues",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/performance-optimizer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/bagit-tagmanifest-coverage-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/dialectic-citation-guard",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/serply-search-mcp",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/idea-darwin",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "productivity"
+      },
+      {
+        "dir": "skills/similarity-search-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/grpc-golang",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "backend"
+      },
+      {
+        "dir": "skills/brooks-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/simplify-code",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/debugger",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/gpt-taste",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/get-seen-in-replies",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "social-media"
+      },
+      {
+        "dir": "skills/value-curve",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/ui-states",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/review-multi-agent-orchestration",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-orchestration"
+      },
+      {
+        "dir": "skills/minimalist-ui",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/http-precondition-order-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/s3-multipart-completion-manifest-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "cloud"
+      },
+      {
+        "dir": "skills/python-packaging",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/visual-emotion-engineer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/audit-context-building",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/godot-gdscript-headless-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "test-automation"
+      },
+      {
+        "dir": "skills/design-token-alias-validation",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/fable-safe-prompt",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/shipping-artifacts",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/error-debugging-error-trace",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "reliability"
+      },
+      {
+        "dir": "skills/design-md",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/tanstack-query-expert",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/progressive-estimation",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/anti-sycophancy",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/social-post-writer-seo",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "social-media"
+      },
+      {
+        "dir": "skills/bagit-payload-oxum-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/idea-to-blueprint",
+        "files": [
+          "SKILL.md",
+          "scripts/lint_blueprint.py"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/idea-evaluator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/invokely-statistics",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/postgresql-optimization",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "database"
+      },
+      {
+        "dir": "skills/lookdev",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/snowflake-development",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/crossframe-org",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/composition-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/logic-lens",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/product-description-generator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/lume",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/mary4beauty",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "customer-support"
+      },
+      {
+        "dir": "skills/documentation-templates",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/wordpress-plugin-development",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/bdistill-knowledge-extraction",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "knowledge-management"
+      },
+      {
+        "dir": "skills/skill-skill",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/linkedin-cli",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "social-media"
+      },
+      {
+        "dir": "skills/writing-great-skills",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/multi-advisor",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-orchestration"
+      },
+      {
+        "dir": "skills/okr-system",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/swiftui-performance-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/aas-discover",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/code-review",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/wasm-component-wit-compatibility",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/pre-release-review",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "devops"
+      },
+      {
+        "dir": "skills/jobs-to-be-done-analyst",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/codebase-to-wordpress-converter",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/project-brief",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/odoo-automated-tests",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "test-automation"
+      },
+      {
+        "dir": "skills/nerdzao-elite",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/document-app",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/laravel-expert",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "backend"
+      },
+      {
+        "dir": "skills/csv-manual-export",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/the-honoured-one",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/chrome-extension-developer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/conductor-status",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/ocfl-inventory-content-manifest-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/android-apk-split-signing-consistency-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mobile"
+      },
+      {
+        "dir": "skills/mcp-tool-developer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mcp"
+      },
+      {
+        "dir": "skills/agent-instructions",
+        "files": [
+          "SKILL.md",
+          "scripts/check_budgets.py",
+          "scripts/check_reachable.py"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/concise-planning",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/parallel-search-mcp",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/android-split-install-coverage-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mobile"
+      },
+      {
+        "dir": "skills/antigravity-skill-orchestrator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/it-manager-pro",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "operations"
+      },
+      {
+        "dir": "skills/inspect-ai-regression-check",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-evaluation"
+      },
+      {
+        "dir": "skills/startup-credits",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/skill-issue",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/wiki-changelog",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/vector-index-tuning",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "database"
+      },
+      {
+        "dir": "skills/database",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "database"
+      },
+      {
+        "dir": "skills/runaway-guard",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/triage",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/grilling",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "productivity"
+      },
+      {
+        "dir": "skills/be-delusional",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/ai-blog-intro-writer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/optim-agent",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "ai-ml"
+      },
+      {
+        "dir": "skills/mcp-registry-lint",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mcp"
+      },
+      {
+        "dir": "skills/content-length-comparator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/compose-migration-preflight",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "containers"
+      },
+      {
+        "dir": "skills/tone-of-voice-analyzer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/avro-schema-evolution-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/hf-cloud-aws-context-discovery",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "cloud"
+      },
+      {
+        "dir": "skills/daily",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "api-integration"
+      },
+      {
+        "dir": "skills/kubernetes-node-drain-inventory-review",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "containers"
+      },
+      {
+        "dir": "skills/ask-questions-if-underspecified",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/falsify",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "productivity"
+      },
+      {
+        "dir": "skills/steve-jobs",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/zip-filename-encoding-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/odoo-qweb-templates",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/agentfolio",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/ios-appstore-preflight",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mobile"
+      },
+      {
+        "dir": "skills/ddd-tactical-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/restosignals",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "sales"
+      },
+      {
+        "dir": "skills/tiktok-slideshows",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "social-media"
+      },
+      {
+        "dir": "skills/word-count-structure-checker",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/cli-for-agents",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/nerdzao-elite-gemini-high",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/aas-compose-stack",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/pre-ship-gate",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "devops"
+      },
+      {
+        "dir": "skills/ai-content-outline-generator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/react-modernization",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/startup-metrics-framework",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "analytics"
+      },
+      {
+        "dir": "skills/osterwalder-canvas-architect",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/takhrij",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/announcement-board",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "communication"
+      },
+      {
+        "dir": "skills/odoo-orm-expert",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "database"
+      },
+      {
+        "dir": "skills/yes-md",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/graphql",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "backend"
+      },
+      {
+        "dir": "skills/swiftui-view-refactor",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/yann-lecun-debate",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "ai-ml"
+      },
+      {
+        "dir": "skills/nextjs-app-router-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/bagit-payload-manifest-coverage-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/weather-pipeline-performance-diagnosis",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/pkg-config-static-link-closure-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/effect-smol-performance-analysis",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/who-pays-agents",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/competitor-summary-report-creator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/idea-os",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/peoplesearch-b2b-enrichment",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "sales"
+      },
+      {
+        "dir": "skills/hig-components-status",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/business-analyst",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "analytics"
+      },
+      {
+        "dir": "skills/terraform-skill",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "cloud"
+      },
+      {
+        "dir": "skills/architect-review",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/iceberg-snapshot-maintenance-review",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/monte-carlo-monitor-creation",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/accesslint-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "accessibility"
+      },
+      {
+        "dir": "skills/oss-hunter",
+        "files": [
+          "SKILL.md",
+          "bin/hunter.py"
+        ],
+        "category": "version-control"
+      },
+      {
+        "dir": "skills/blog-title-generator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/blockvectra-docs",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/write-design-md",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/tutorial-engineer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/loop-library",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-orchestration"
+      },
+      {
+        "dir": "skills/rayden-code",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/orchestrate",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-orchestration"
+      },
+      {
+        "dir": "skills/python-fastapi-development",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "backend"
+      },
+      {
+        "dir": "skills/givagent",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/organization-design",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/react-component-performance",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/high-end-visual-design",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/ocfl-object-root-declaration-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/service-mesh-expert",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "containers"
+      },
+      {
+        "dir": "skills/advanced-evaluation",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-evaluation"
+      },
+      {
+        "dir": "skills/deep-research-framework",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/10-andruia-skill-smith",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/sop-company-wiki",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "knowledge-management"
+      },
+      {
+        "dir": "skills/faf-wizard",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/review-swarm",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/local-llm-expert",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/lookdev-auto",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/bifrost-gateway",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/javascript-testing-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/agenttrace-session-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-evaluation"
+      },
+      {
+        "dir": "skills/yann-lecun",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "ai-ml"
+      },
+      {
+        "dir": "skills/ux-persuasion-engineer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/accesslint-diff",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "accessibility"
+      },
+      {
+        "dir": "skills/agent-evaluation",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-evaluation"
+      },
+      {
+        "dir": "skills/magic-ui-generator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/ai-code-generation-guardrails",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/hig-components-system",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/antigravity-design-expert",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/ax-extract-workflow",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/vexor",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/diagnosing-bugs",
+        "files": [
+          "SKILL.md",
+          "scripts/hitl-loop.template.sh"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/resumable-implementation-contracts",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/sql-running-totals-tied-order",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "database"
+      },
+      {
+        "dir": "skills/styleseed-design-review",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/bounce-rate-estimator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "analytics"
+      },
+      {
+        "dir": "skills/reference-builder",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/http-range-response-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/boring-marketing-positioning-angles",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/parlayapi-archive-coverage",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/anti-ui-slop",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/business-continuity",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/i18n-localization",
+        "files": [
+          "SKILL.md",
+          "scripts/i18n_checker.py"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/frontend-lighthouse",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "test-automation"
+      },
+      {
+        "dir": "skills/mise-configurator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/og-tag-generator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "social-media"
+      },
+      {
+        "dir": "skills/i-have-adhd",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "accessibility"
+      },
+      {
+        "dir": "skills/openclaw-github-repo-commander",
+        "files": [
+          "SKILL.md",
+          "scripts/repo-audit.sh"
+        ],
+        "category": "version-control"
+      },
+      {
+        "dir": "skills/http-status-code-tester",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/boring-marketing-find-local-clients",
+        "files": [
+          "SKILL.md",
+          "scripts/places_search.py",
+          "scripts/site_check.py"
+        ],
+        "category": "sales"
+      },
+      {
+        "dir": "skills/webmcp-lint",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mcp"
+      },
+      {
+        "dir": "skills/system-prompt-lookup",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/trust-calibrator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/code-review-excellence",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/design-it",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/cold-email",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "sales"
+      },
+      {
+        "dir": "skills/fp-ts-react",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/faq-generator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/brooks-lint",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/onboarding",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "conversion-optimization"
+      },
+      {
+        "dir": "skills/product-engineering-propose",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/ui-visual-validator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/product-manager",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/json-schema-manual",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/domain-modeling",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/agentic-test-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/ckw-design",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/not-human-search-mcp",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mcp"
+      },
+      {
+        "dir": "skills/claude-code-breaking-changes",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/skill-suggester",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/audit-agent-run-evidence",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-evaluation"
+      },
+      {
+        "dir": "skills/page-speed-score-simulator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/workflow-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/git-submodule-release-archive-coverage",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "version-control"
+      },
+      {
+        "dir": "skills/ai-agent-development",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "ai-agents"
+      },
+      {
+        "dir": "skills/python-performance-optimization",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/product-engineering-competitor-analysis",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/odoo-project-timesheet",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/20-andruia-niche-intelligence",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/derive-tests",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/llm-application-dev-prompt-optimize",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/web-project-brainstorming",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/crossframe-debate",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "productivity"
+      },
+      {
+        "dir": "skills/unpolish-ai-writing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/og-social-card-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "social-media"
+      },
+      {
+        "dir": "skills/renhua",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "social-media"
+      },
+      {
+        "dir": "skills/bill-gates",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/android-app-link-association-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mobile"
+      },
+      {
+        "dir": "skills/onboarding-psychologist",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "conversion-optimization"
+      },
+      {
+        "dir": "skills/cinematic-ui-ux",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/ai-native-cli",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/stitch-ui-design",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/design-how-ui-review",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/ocfl-inventory-sidecar-fixity-verification",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/humanize-chinese",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/markdown-rendering",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/pro-launch",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/loss-aversion-designer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/edgrapi",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/sam-altman",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/brooks-test",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/bagit-payload-fixity-verification",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/awareness-stage-mapper",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/design-theme-guide",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/customer-psychographic-profiler",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/illyism-intro",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/uncle-bob-craft",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/ai-product",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/llm-prompt-optimizer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/instructree",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/bagit-fetch-completeness-review",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/claude-speed-reader",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "productivity"
+      },
+      {
+        "dir": "skills/ai-code-review-triage",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/design-taste-frontend",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/hig-platforms",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/deterministic-design",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/grill-me",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "productivity"
+      },
+      {
+        "dir": "skills/c4-component",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/e2e-testing-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "test-automation"
+      },
+      {
+        "dir": "skills/social-metadata-hardening",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "social-media"
+      },
+      {
+        "dir": "skills/emotional-arc-designer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/gemini-api-integration",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/cro",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "conversion-optimization"
+      },
+      {
+        "dir": "skills/using-agent-skills",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/ui-from-screenshot",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "frontend"
+      },
+      {
+        "dir": "skills/prototype",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/npm-package-exports-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/co-marketing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/k6-load-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "test-automation"
+      },
+      {
+        "dir": "skills/elf-runpath-dependency-resolution-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/itil-expert",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "operations"
+      },
+      {
+        "dir": "skills/radix-ui-design-system",
+        "files": [
+          "SKILL.md",
+          "examples/dialog-example.tsx",
+          "examples/dropdown-example.tsx"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/geo-proposal",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "sales"
+      },
+      {
+        "dir": "skills/telegram-channel-ads",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/team-collaboration-issue",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/oci-image-platform-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "containers"
+      },
+      {
+        "dir": "skills/flutter-expert",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mobile"
+      },
+      {
+        "dir": "skills/goal-loop",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/xdg-desktop-entry-localized-key-resolution-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "operations"
+      },
+      {
+        "dir": "skills/wiki-yylo",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "knowledge-management"
+      },
+      {
+        "dir": "skills/fieldgrid-web-data",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/jq",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "developer-tools"
+      },
+      {
+        "dir": "skills/matematico-tao",
+        "files": [
+          "SKILL.md",
+          "scripts/complexity_analyzer.py",
+          "scripts/dependency_graph.py"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/email-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/boring-marketing-direct-response-copy",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/rayden-use",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/subject-line-psychologist",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/azure-monitor-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "reliability"
+      },
+      {
+        "dir": "skills/ilya-sutskever",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "ai-ml"
+      },
+      {
+        "dir": "skills/ats-hiring-intel",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/logic-locate",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/kernel-prompt",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/wiki-builder",
+        "files": [
+          "SKILL.md",
+          "scripts/init_wiki.sh"
+        ],
+        "category": "knowledge-management"
+      },
+      {
+        "dir": "skills/wgm",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/odoo-sales-crm-expert",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "sales"
+      },
+      {
+        "dir": "skills/ponder",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/ai-text-check",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "writing"
+      },
+      {
+        "dir": "skills/property-based-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/redesign-existing-projects",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/api-design-principles",
+        "files": [
+          "SKILL.md",
+          "assets/rest-api-template.py"
+        ],
+        "category": "backend"
+      },
+      {
+        "dir": "skills/swiftui-liquid-glass",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mobile"
+      },
+      {
+        "dir": "skills/database-design",
+        "files": [
+          "SKILL.md",
+          "scripts/schema_validator.py"
+        ],
+        "category": "database"
+      },
+      {
+        "dir": "skills/interview-me",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/go-in-depth",
+        "files": [
+          "SKILL.md",
+          "scripts/workflow-script.js"
+        ],
+        "category": "research"
+      },
+      {
+        "dir": "skills/project-skill-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/company-email-accounts",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "operations"
+      },
+      {
+        "dir": "skills/server-management",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "operations"
+      },
+      {
+        "dir": "skills/geminiignore-finops",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/aas-review-stack",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/code-documentation-doc-generate",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "documentation"
+      },
+      {
+        "dir": "skills/complexity-cuts",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "debugging"
+      },
+      {
+        "dir": "skills/klaviyo-automation",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/windows-agent-shell",
+        "files": [
+          "SKILL.md",
+          "scripts/check_text.py",
+          "scripts/probe_argv.py"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/sequence-psychologist",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/mqtt5-session-recovery-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/mailtrap-testing-with-sandbox",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/competitive-landscape",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/creative-psychology-hooks",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/setup-matt-pocock-skills",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/multi-cloud-architecture",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "cloud"
+      },
+      {
+        "dir": "skills/shacl-core-validation-regression-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/legacy-modernizer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "development"
+      },
+      {
+        "dir": "skills/moyu",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/airflow-dag-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "data-engineering"
+      },
+      {
+        "dir": "skills/identity-mirror",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/cmake-install-relocatability-testing",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/agentic-verify",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/react-native-architecture",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mobile"
+      },
+      {
+        "dir": "skills/competitor-gap-analyzer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/git-tree-path-portability-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "version-control"
+      },
+      {
+        "dir": "skills/artifact-yylo",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "knowledge-management"
+      },
+      {
+        "dir": "skills/graceful-shutdown",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "backend"
+      },
+      {
+        "dir": "skills/axum-development",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "backend"
+      },
+      {
+        "dir": "skills/email-receipt-check",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/error-handling-patterns",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/hybrid-search-implementation",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      },
+      {
+        "dir": "skills/data-storytelling",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "analytics"
+      },
+      {
+        "dir": "skills/approval-bound-record-change",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "architecture"
+      },
+      {
+        "dir": "skills/ui-lint",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "design"
+      },
+      {
+        "dir": "skills/skill-seekers",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "skill-authoring"
+      },
+      {
+        "dir": "skills/wechat-official-account-strategist",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "social-media"
+      },
+      {
+        "dir": "skills/network-engineer",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "operations"
+      },
+      {
+        "dir": "skills/timemoat",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "analytics"
+      },
+      {
+        "dir": "skills/android-jetpack-compose-expert",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "mobile"
+      },
+      {
+        "dir": "skills/pitch-psychologist",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "sales"
+      },
+      {
+        "dir": "skills/market-sizing-analysis",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/product-design-harness",
+        "files": [
+          "SKILL.md",
+          "resources/scripts/check_override.py",
+          "resources/scripts/check_review.py",
+          "resources/scripts/jev_gate.py"
+        ],
+        "category": "product"
+      },
+      {
+        "dir": "skills/product-engineering-retro",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "agent-tooling"
+      },
+      {
+        "dir": "skills/brooks-debt",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "code-quality"
+      },
+      {
+        "dir": "skills/ygift-mcp",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "market-research"
+      },
+      {
+        "dir": "skills/outreach-email-template-generator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "sales"
+      },
+      {
+        "dir": "skills/email-deliverability-gate",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "marketing"
+      },
+      {
+        "dir": "skills/saas-stack-detector",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "business"
+      },
+      {
+        "dir": "skills/icalendar-recurrence-audit",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "productivity"
+      },
+      {
+        "dir": "skills/what-could-break",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "testing"
+      },
+      {
+        "dir": "skills/conductor-validator",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "project-management"
+      },
+      {
+        "dir": "skills/llm-structured-output",
+        "files": [
+          "SKILL.md"
+        ],
+        "category": "llm-development"
+      }
+    ]
+  }
+}
