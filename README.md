@@ -1,14 +1,12 @@
 # Skill Lens
 
-**1,000 agent skills across the product lifecycle.** Pick a stage, compare Claude Code, OpenAI Codex and Antigravity, and follow each portability flag back to a file and line.
+A reference for moving agent skills between Claude Code, Codex and Antigravity. I wanted to know which parts of a skill I’d need to change before using it with another tool.
 
-[Explore the catalog](https://aminreza3303.github.io/skill-lens/) · [CSV](https://aminreza3303.github.io/skill-lens/skills.csv) · [JSON](https://aminreza3303.github.io/skill-lens/skills.json) · [گزارش فارسی](REPORT.fa.md)
-
-[![Portability signals for the three coding environments](comparison.png)](https://aminreza3303.github.io/skill-lens/)
+[Catalog](https://aminreza3303.github.io/skill-lens/) · [CSV](https://aminreza3303.github.io/skill-lens/skills.csv) · [JSON](https://aminreza3303.github.io/skill-lens/skills.json) · [گزارش فارسی](REPORT.fa.md)
 
 ## What changes when you switch hosts?
 
-**216** skills triggered no rule. **643** raised setup signals in all three environments. **141** triggered a review in at least one environment. These are static findings from 1,000 instruction files, 329 code files in 81 skill directories and six dependency manifests. No third-party skill was installed or run.
+I checked 1,000 public skills by reading their instructions and scanning the accompanying code. I didn’t run the skills. For 216, the scan found no dependency markers. Another 643 had setup notes for all three tools. The remaining 141 need a closer look in at least one environment.
 
 | Environment | Candidate | Check setup | Review first |
 | --- | ---: | ---: | ---: |
@@ -30,22 +28,27 @@ The counts reflect the mix of sources and the markers we looked for. They cannot
 
 Build and Quality account for 483 entries in this sample. Of the 148 entries without a clear primary stage, 120 lacked a strong cue and 28 tied. The dataset includes 156 recorded stage adjustments with reasons. Those adjustments affect the lifecycle filters only.
 
-## One product, eight handoffs
+<details>
+<summary>Example · Retrying a request after a lost response</summary>
 
-Imagine a team building a shared inbox for support requests. The following is a suggested workflow using entries from the catalog. Each step has a deliverable the next person can check.
+A customer sends a request. The service finishes the work, but the reply never arrives. The customer clicks retry. This is how I’d use the catalog to plan the feature, starting with what the customer can see. The workflow is hypothetical.
 
-| Stage | Skill | Deliverable |
+| Stage | Skill | What to check |
 | --- | --- | --- |
-| Discovery | [market-research](https://aminreza3303.github.io/skill-lens/?skill=market-research) | Compare how three competing inboxes handle duplicate replies. Link each claim to evidence. |
-| Planning | [to-prd](https://aminreza3303.github.io/skill-lens/?skill=to-prd) | Define when a reply belongs to one owner and what happens on timeout. |
-| Design | [frontend-design](https://aminreza3303.github.io/skill-lens/?skill=frontend-design) | Show the assignment state and the conflict message to both operators. |
-| Build | [backend-patterns](https://aminreza3303.github.io/skill-lens/?skill=backend-patterns) | Specify a claim operation that rejects a second owner. |
-| Quality | [webapp-testing](https://aminreza3303.github.io/skill-lens/?skill=webapp-testing) | Race two sessions and capture which reply reached the customer. |
-| Launch | [vercel-deploy](https://aminreza3303.github.io/skill-lens/?skill=vercel-deploy) | Prepare a preview for the support team and record a rollback point. |
-| Operations | [incident-management](https://aminreza3303.github.io/skill-lens/?skill=incident-management) | Assign an incident owner if duplicate replies rise after rollout. |
-| Growth | [growth-loops](https://aminreza3303.github.io/skill-lens/?skill=growth-loops) | Test whether inviting a teammate leads to repeat shared-inbox use. |
+| Discovery | [market-research](https://aminreza3303.github.io/skill-lens/?skill=market-research) | How do similar services distinguish a timeout from a failed request? |
+| Planning | [to-prd](https://aminreza3303.github.io/skill-lens/?skill=to-prd) | Define when a retry counts as the same request and how long the result stays available. |
+| Design | [frontend-design](https://aminreza3303.github.io/skill-lens/?skill=frontend-design) | Show what the customer sees while the outcome is still unknown. |
+| Build | [backend-patterns](https://aminreza3303.github.io/skill-lens/?skill=backend-patterns) | Reuse the request ID to retrieve completed work and prevent a second charge. |
+| Quality | [webapp-testing](https://aminreza3303.github.io/skill-lens/?skill=webapp-testing) | Drop the reply after completion. Retry twice and verify one result and one billing entry. |
+| Launch | [vercel-deploy](https://aminreza3303.github.io/skill-lens/?skill=vercel-deploy) | Test the retry screen in a preview using simulated billing. |
+| Operations | [incident-management](https://aminreza3303.github.io/skill-lens/?skill=incident-management) | Decide who investigates when two charges share a request ID. |
+| Growth | [growth-loops](https://aminreza3303.github.io/skill-lens/?skill=growth-loops) | Check whether customers who recover their work come back to start another task. |
+
+</details>
 
 ## Method
+
+The scan covers 1,000 instruction files, 329 code files in 81 skill directories and six dependency manifests.
 
 1. **Freeze the inputs.** [Four repositories](SOURCES.md) contributed 19 Anthropic entries, 35 OpenAI entries, 307 ECC entries and 639 Agentic Awesome Skills entries. [The manifest](data/manifest.json) records exact commits and paths. No private inventory enters the public dataset.
 2. **Assign a stage.** [The classifier](lens/stages.py) matches English terms in the directory name and description. A phrase earns three points and a word earns one. Name matches count twice. Ties go to Cross-functional. With no matches we use a mapped source category if available. [Reviewed exceptions](data/stage-review.json) record a replacement and reason. A primary stage helps filtering. Many skills span multiple stages.

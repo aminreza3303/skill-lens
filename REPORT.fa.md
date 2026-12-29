@@ -1,12 +1,12 @@
 <div dir="rtl">
 
-# بررسی ۱۰۰۰ اسکیل در چرخه‌ی توسعه‌ی محصول
+# انتقال اسکیل‌ها بین ابزارهای توسعه‌ی محصول
 
 [داشبورد تعاملی](https://aminreza3303.github.io/skill-lens/) · [فایل CSV](https://aminreza3303.github.io/skill-lens/skills.csv) · [داده‌های JSON](https://aminreza3303.github.io/skill-lens/skills.json) · [روش انتخاب منابع](SOURCES.md)
 
 ## نتیجه‌ی اصلی
 
-از ۱۰۰۰ اسکیل عمومی، در **۲۱۶ مورد** هیچ‌کدام از الگوهای وابستگی تعریف‌شده پیدا نشد. **۶۴۳ مورد** در هر سه محیط نشانه‌هایی از نیاز به تنظیمات داشتند. **۱۴۱ مورد** در دست‌کم یک محیط به بازبینی بیشتر نیاز داشتند.
+از ۱۰۰۰ اسکیل عمومی، در ۲۱۶ مورد هیچ‌کدام از الگوهای وابستگی تعریف‌شده پیدا نشد. ۶۴۳ مورد در هر سه محیط نشانه‌هایی از نیاز به تنظیمات داشتند. ۱۴۱ مورد در دست‌کم یک محیط به بازبینی بیشتر نیاز داشتند.
 
 این نتایج از تحلیل ایستای ۱۰۰۰ فایل راهنما، ۳۲۹ فایل کد همراه در ۸۱ پوشه و ۶ فایل تعریف وابستگی به‌دست آمد. هیچ اسکیل شخص ثالثی نصب یا اجرا نشد. منظور از محیط OpenAI در این بررسی، Codex است. درباره‌ی اجرای اسکیل در چت معمولی ChatGPT یا همه‌ی مدل‌های GPT نتیجه‌گیری نکردیم.
 
@@ -26,18 +26,18 @@
 
 ## نمونه‌ی کاربردی برای یک تیم محصول
 
-فرض کنید دو کارشناس پشتیبانی هم‌زمان به یک پیام پاسخ می‌دهند. تیم می‌خواهد با تعیین مالک هر پیام، پاسخ تکراری را کاهش دهد. این جدول مسیر پیشنهادی بررسی اسکیل‌ها برای همین مسئله است.
+فرض کنید سرویس کار را تمام کرده اما پاسخ به مشتری نرسیده است. اگر مشتری دوباره دکمه را بزند، چطور می‌توانیم نتیجه‌ی قبلی را نشان بدهیم و فقط یک بار هزینه بگیریم؟ جدول زیر یک مسیر پیشنهادی برای بررسی این مسئله است. اسکیل‌ها در این سناریو اجرا نشده‌اند.
 
 | مرحله | اسکیل پیشنهادی | خروجی قابل بررسی |
 |---|---|---|
-| کشف مسئله | [market-research](https://aminreza3303.github.io/skill-lens/?skill=market-research) | روش سه رقیب برای جلوگیری از پاسخ تکراری، همراه با منبع |
-| برنامه‌ریزی | [to-prd](https://aminreza3303.github.io/skill-lens/?skill=to-prd) | قوانین مالکیت پیام و شرایط آزاد شدن آن |
-| طراحی | [frontend-design](https://aminreza3303.github.io/skill-lens/?skill=frontend-design) | نمایش وضعیت پیام به هر دو کارشناس |
-| ساخت | [backend-patterns](https://aminreza3303.github.io/skill-lens/?skill=backend-patterns) | تعریف رفتار سرور هنگام دو درخواست هم‌زمان |
-| تضمین کیفیت | [webapp-testing](https://aminreza3303.github.io/skill-lens/?skill=webapp-testing) | آزمون با دو نشست مرورگر و ثبت نتیجه |
-| انتشار | [vercel-deploy](https://aminreza3303.github.io/skill-lens/?skill=vercel-deploy) | نسخه‌ی پیش‌نمایش و نقطه‌ی بازگشت |
-| عملیات | [incident-management](https://aminreza3303.github.io/skill-lens/?skill=incident-management) | مسئول پیگیری و رویه‌ی رسیدگی به افزایش پاسخ‌های تکراری |
-| رشد | [growth-loops](https://aminreza3303.github.io/skill-lens/?skill=growth-loops) | آزمون اثر دعوت همکار بر استفاده‌ی مجدد از صندوق مشترک |
+| کشف مسئله | [market-research](https://aminreza3303.github.io/skill-lens/?skill=market-research) | مقایسه‌ی پیام‌هایی که سرویس‌های مشابه هنگام قطع ارتباط نشان می‌دهند |
+| برنامه‌ریزی | [to-prd](https://aminreza3303.github.io/skill-lens/?skill=to-prd) | تعریف درخواست تکراری و مدت نگه‌داری نتیجه |
+| طراحی | [frontend-design](https://aminreza3303.github.io/skill-lens/?skill=frontend-design) | طراحی وضعیت انتظار وقتی نتیجه هنوز مشخص نیست |
+| ساخت | [backend-patterns](https://aminreza3303.github.io/skill-lens/?skill=backend-patterns) | بازیابی نتیجه با شناسه‌ی درخواست و جلوگیری از ثبت هزینه‌ی دوم |
+| تضمین کیفیت | [webapp-testing](https://aminreza3303.github.io/skill-lens/?skill=webapp-testing) | قطع پاسخ پس از اتمام کار، دو تلاش مجدد و بررسی ثبت یک نتیجه و یک هزینه |
+| انتشار | [vercel-deploy](https://aminreza3303.github.io/skill-lens/?skill=vercel-deploy) | پیش‌نمایش رابط با پرداخت شبیه‌سازی‌شده |
+| عملیات | [incident-management](https://aminreza3303.github.io/skill-lens/?skill=incident-management) | تعیین مسئول بررسی دو هزینه با یک شناسه‌ی درخواست |
+| رشد | [growth-loops](https://aminreza3303.github.io/skill-lens/?skill=growth-loops) | سنجش بازگشت مشتریانی که توانستند نتیجه‌ی قبلی را بازیابی کنند |
 
 ## چه چیزی را باید دستی بررسی کرد؟
 

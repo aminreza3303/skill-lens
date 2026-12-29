@@ -8,7 +8,7 @@ header{height:74px;border-bottom:1px solid var(--line)}
 strong{font-size:23px;letter-spacing:-.9px;gap:8px}
 a,button{color:var(--green);text-underline-offset:4px;font-size:14px;font-weight:600}
 nav,footer{gap:20px;flex-wrap:wrap}
-h1{font-size:clamp(35px,4.6vw,57px);font-weight:650;letter-spacing:-.055em;line-height:1.08;margin:35px 0 14px;text-wrap:balance}
+h1{font-size:clamp(28px,3vw,36px);font-weight:650;letter-spacing:-.035em;line-height:1.08;margin:24px 0 10px;text-wrap:balance}
 h2{font-size:21px;letter-spacing:-.7px;margin:0}
 p{margin:0;color:var(--muted)}
 .intro{font-size:17px;max-width:84ch}
