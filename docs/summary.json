@@ -4,22 +4,22 @@
   "codeFiles": 329,
   "manifests": 6,
   "stages": {
-    "Planning": 54,
+    "Planning": 55,
     "Build": 302,
-    "Design": 96,
-    "Quality": 174,
-    "Cross-functional": 150,
-    "Growth": 74,
-    "Discovery": 62,
-    "Launch": 32,
+    "Design": 94,
+    "Quality": 181,
+    "Cross-functional": 148,
+    "Growth": 73,
+    "Discovery": 63,
+    "Launch": 28,
     "Operations": 56
   },
   "stageRules": {
-    "source category": 222,
-    "keywords": 494,
-    "no cue": 117,
-    "editorial": 135,
-    "tie": 32
+    "source category": 214,
+    "keywords": 482,
+    "no cue": 120,
+    "editorial": 156,
+    "tie": 28
   },
   "sources": {
     "sickn33/agentic-awesome-skills": 639,

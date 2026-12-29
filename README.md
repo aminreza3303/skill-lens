@@ -22,6 +22,14 @@ There are false positives too. [Figma implementation](https://aminreza3303.githu
 
 The counts reflect the mix of sources and the markers we looked for. They cannot establish which product works best. Codex here means the coding agent. A normal ChatGPT conversation or an arbitrary GPT model has not been evaluated.
 
+## Where the skills fit
+
+| Discovery | Planning | Design | Build | Quality | Launch | Operations | Growth | Cross-functional |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 63 | 55 | 94 | 302 | 181 | 28 | 56 | 73 | 148 |
+
+Build and Quality account for 483 entries in this sample. Of the 148 entries without a clear primary stage, 120 lacked a strong cue and 28 tied. The dataset includes 156 recorded stage adjustments with reasons. Those adjustments affect the lifecycle filters only.
+
 ## One product, eight handoffs
 
 Imagine a team building a shared inbox for support requests. The following is a suggested workflow using entries from the catalog. Each step has a deliverable the next person can check.

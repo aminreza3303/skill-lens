@@ -223,7 +223,7 @@
     "evidence": []
   },
   {
-    "reason": "Checks an existing implementation for accessibility or contrast problems.",
+    "reason": "Audits pages against accessibility rules.",
     "name": "accesslint-audit",
     "stage": "Quality",
     "rule": "editorial",
@@ -243,7 +243,7 @@
     "evidence": []
   },
   {
-    "reason": "Checks an existing implementation for accessibility or contrast problems.",
+    "reason": "Detects new accessibility violations.",
     "name": "accesslint-diff",
     "stage": "Quality",
     "rule": "editorial",
@@ -334,10 +334,10 @@
     "evidence": []
   },
   {
-    "reason": "",
+    "reason": "Audits agent architecture for defects.",
     "name": "agent-architecture-audit",
-    "stage": "Cross-functional",
-    "rule": "tie",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [
       "regression",
       "code"
@@ -363,7 +363,7 @@
     ]
   },
   {
-    "reason": "Evaluates the behavior of software or an agent.",
+    "reason": "Compares agent performance on shared tasks.",
     "name": "agent-eval",
     "stage": "Quality",
     "rule": "editorial",
@@ -425,7 +425,7 @@
     ]
   },
   {
-    "reason": "Implements agent or retrieval infrastructure.",
+    "reason": "Defines agent tools and observation formats.",
     "name": "agent-harness-construction",
     "stage": "Build",
     "rule": "editorial",
@@ -852,10 +852,10 @@
     "evidence": []
   },
   {
-    "reason": "Creates marketing content for audience acquisition.",
+    "reason": "",
     "name": "ai-blog-intro-writer",
-    "stage": "Growth",
-    "rule": "editorial",
+    "stage": "Cross-functional",
+    "rule": "no cue",
     "cues": [],
     "category": "writing",
     "source": "sickn33/agentic-awesome-skills",
@@ -916,10 +916,10 @@
     ]
   },
   {
-    "reason": "Evaluates the behavior of software or an agent.",
+    "reason": "",
     "name": "ai-code-generation-guardrails",
-    "stage": "Quality",
-    "rule": "editorial",
+    "stage": "Cross-functional",
+    "rule": "tie",
     "cues": [
       "code",
       "tests",
@@ -980,10 +980,10 @@
     ]
   },
   {
-    "reason": "Creates marketing content for audience acquisition.",
+    "reason": "",
     "name": "ai-content-outline-generator",
-    "stage": "Growth",
-    "rule": "editorial",
+    "stage": "Cross-functional",
+    "rule": "no cue",
     "cues": [],
     "category": "writing",
     "source": "sickn33/agentic-awesome-skills",
@@ -1140,10 +1140,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Specifies machine-readable CLI behavior.",
     "name": "ai-native-cli",
-    "stage": "Design",
-    "rule": "keywords",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [
       "design"
     ],
@@ -1255,10 +1255,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Implements Airflow data pipelines.",
     "name": "airflow-dag-patterns",
-    "stage": "Cross-functional",
-    "rule": "tie",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [
       "build",
       "testing",
@@ -1333,10 +1333,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Checks consistency across Android packages.",
     "name": "android-apk-split-signing-consistency-audit",
-    "stage": "Build",
-    "rule": "source category",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [],
     "category": "mobile",
     "source": "sickn33/agentic-awesome-skills",
@@ -1383,7 +1383,7 @@
     ]
   },
   {
-    "reason": "Implements application architecture patterns.",
+    "reason": "Structures Android modules and dependencies.",
     "name": "android-clean-architecture",
     "stage": "Build",
     "rule": "editorial",
@@ -1451,7 +1451,7 @@
     ]
   },
   {
-    "reason": "Evaluates the behavior of software or an agent.",
+    "reason": "Runs end-to-end UI checks on an emulator.",
     "name": "android_ui_verification",
     "stage": "Quality",
     "rule": "editorial",
@@ -1497,7 +1497,7 @@
     "evidence": []
   },
   {
-    "reason": "Implements application architecture patterns.",
+    "reason": "Generates Angular components and applications.",
     "name": "angular-developer",
     "stage": "Build",
     "rule": "editorial",
@@ -1732,7 +1732,7 @@
     ]
   },
   {
-    "reason": "Designs a software interface or data model rather than a visual layout.",
+    "reason": "Defines REST endpoints and response behavior.",
     "name": "api-design",
     "stage": "Build",
     "rule": "editorial",
@@ -1762,7 +1762,7 @@
     ]
   },
   {
-    "reason": "Designs a software interface or data model rather than a visual layout.",
+    "reason": "Structures REST and GraphQL interfaces.",
     "name": "api-design-principles",
     "stage": "Build",
     "rule": "editorial",
@@ -1924,10 +1924,10 @@
     ]
   },
   {
-    "reason": "Captures the intended outcome or decisions before implementation.",
+    "reason": "",
     "name": "architecture-decision-records",
-    "stage": "Planning",
-    "rule": "editorial",
+    "stage": "Cross-functional",
+    "rule": "no cue",
     "cues": [],
     "category": "",
     "source": "affaan-m/ECC",
@@ -2228,10 +2228,10 @@
     "evidence": []
   },
   {
-    "reason": "",
+    "reason": "Verifies evidence for claimed task completion.",
     "name": "audit-agent-run-evidence",
-    "stage": "Launch",
-    "rule": "keywords",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [
       "deployment"
     ],
@@ -2301,10 +2301,10 @@
     ]
   },
   {
-    "reason": "Implements agent or retrieval infrastructure.",
+    "reason": "",
     "name": "autonomous-agent-harness",
-    "stage": "Build",
-    "rule": "editorial",
+    "stage": "Cross-functional",
+    "rule": "tie",
     "cues": [
       "code",
       "operations"
@@ -2370,10 +2370,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Tests compatibility between Avro schemas.",
     "name": "avro-schema-evolution-audit",
-    "stage": "Build",
-    "rule": "source category",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [],
     "category": "data-engineering",
     "source": "sickn33/agentic-awesome-skills",
@@ -2464,10 +2464,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Implements HTTP services in Rust.",
     "name": "axum-development",
-    "stage": "Quality",
-    "rule": "keywords",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [
       "test",
       "tests"
@@ -2491,7 +2491,7 @@
     ]
   },
   {
-    "reason": "Manages service reliability and infrastructure.",
+    "reason": "Routes infrastructure logs for monitoring.",
     "name": "azure-monitor-audit",
     "stage": "Operations",
     "rule": "editorial",
@@ -2572,10 +2572,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Validates file declaration encoding.",
     "name": "bagit-declaration-encoding-audit",
-    "stage": "Build",
-    "rule": "source category",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [],
     "category": "data-engineering",
     "source": "sickn33/agentic-awesome-skills",
@@ -2596,10 +2596,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Checks completeness of fetched files.",
     "name": "bagit-fetch-completeness-review",
-    "stage": "Build",
-    "rule": "source category",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [],
     "category": "data-engineering",
     "source": "sickn33/agentic-awesome-skills",
@@ -2620,10 +2620,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Verifies payload integrity against a digest.",
     "name": "bagit-payload-fixity-verification",
-    "stage": "Build",
-    "rule": "source category",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [],
     "category": "data-engineering",
     "source": "sickn33/agentic-awesome-skills",
@@ -2670,10 +2670,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Validates payload byte and stream counts.",
     "name": "bagit-payload-oxum-audit",
-    "stage": "Build",
-    "rule": "source category",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [],
     "category": "data-engineering",
     "source": "sickn33/agentic-awesome-skills",
@@ -3057,10 +3057,10 @@
     ]
   },
   {
-    "reason": "Creates marketing content for audience acquisition.",
+    "reason": "",
     "name": "blog-title-generator",
-    "stage": "Growth",
-    "rule": "editorial",
+    "stage": "Cross-functional",
+    "rule": "no cue",
     "cues": [],
     "category": "writing",
     "source": "sickn33/agentic-awesome-skills",
@@ -3140,7 +3140,7 @@
     ]
   },
   {
-    "reason": "Investigates customer needs and market segments.",
+    "reason": "Investigates audience needs in public conversations.",
     "name": "boring-marketing-audience-research",
     "stage": "Discovery",
     "rule": "editorial",
@@ -3743,9 +3743,9 @@
     ]
   },
   {
-    "reason": "Evaluates the behavior of software or an agent.",
+    "reason": "Finds and fixes software defects.",
     "name": "bug-hunter",
-    "stage": "Quality",
+    "stage": "Build",
     "rule": "editorial",
     "cues": [
       "debugging",
@@ -3798,10 +3798,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Configures the Bun toolchain.",
     "name": "bun-runtime",
-    "stage": "Quality",
-    "rule": "keywords",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [
       "test"
     ],
@@ -3851,7 +3851,7 @@
     "evidence": []
   },
   {
-    "reason": "Manages service reliability and infrastructure.",
+    "reason": "Plans continuity during disruptions.",
     "name": "business-continuity",
     "stage": "Operations",
     "rule": "editorial",
@@ -4728,10 +4728,10 @@
     "evidence": []
   },
   {
-    "reason": "",
+    "reason": "Audits repository changes before push.",
     "name": "codebase-audit-pre-push",
-    "stage": "Build",
-    "rule": "keywords",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [
       "code"
     ],
@@ -4939,10 +4939,10 @@
     "evidence": []
   },
   {
-    "reason": "",
+    "reason": "Identifies competitors and maps the market.",
     "name": "competitive-platform-analysis",
-    "stage": "Quality",
-    "rule": "keywords",
+    "stage": "Discovery",
+    "rule": "editorial",
     "cues": [
       "benchmark"
     ],
@@ -5095,10 +5095,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Implements application state and navigation.",
     "name": "compose-multiplatform-patterns",
-    "stage": "Design",
-    "rule": "keywords",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [
       "ui"
     ],
@@ -5183,10 +5183,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Checks project artifacts for consistency.",
     "name": "conductor-validator",
-    "stage": "Build",
-    "rule": "keywords",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [
       "implementation"
     ],
@@ -5349,7 +5349,7 @@
     "evidence": []
   },
   {
-    "reason": "Implements application runtime behavior.",
+    "reason": "Adds caching based on file content.",
     "name": "content-hash-cache-pattern",
     "stage": "Build",
     "rule": "editorial",
@@ -5568,9 +5568,9 @@
     ]
   },
   {
-    "reason": "Inspects changes and failing checks in a code review.",
+    "reason": "Drafts commit messages from staged changes.",
     "name": "conventional-commit-review",
-    "stage": "Quality",
+    "stage": "Build",
     "rule": "editorial",
     "cues": [],
     "category": "",
@@ -5588,10 +5588,10 @@
     "evidence": []
   },
   {
-    "reason": "",
+    "reason": "Implements a reactive application backend.",
     "name": "convex",
-    "stage": "Cross-functional",
-    "rule": "tie",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [
       "backend",
       "design",
@@ -5638,10 +5638,10 @@
     "evidence": []
   },
   {
-    "reason": "",
+    "reason": "Implements model routing and request budgets.",
     "name": "cost-aware-llm-pipeline",
-    "stage": "Cross-functional",
-    "rule": "no cue",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [],
     "category": "",
     "source": "affaan-m/ECC",
@@ -5882,10 +5882,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Checks contract consistency across platforms.",
     "name": "cross-platform-contract-propagation-audit",
-    "stage": "Cross-functional",
-    "rule": "tie",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [
       "analytics",
       "tests"
@@ -6136,10 +6136,10 @@
     ]
   },
   {
-    "reason": "Creates marketing content for audience acquisition.",
+    "reason": "",
     "name": "crosspost",
-    "stage": "Growth",
-    "rule": "editorial",
+    "stage": "Cross-functional",
+    "rule": "no cue",
     "cues": [],
     "category": "",
     "source": "affaan-m/ECC",
@@ -6241,10 +6241,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Estimates click-through performance.",
     "name": "ctr-predictor",
-    "stage": "Quality",
-    "rule": "keywords",
+    "stage": "Growth",
+    "rule": "editorial",
     "cues": [
       "benchmark"
     ],
@@ -6271,10 +6271,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Handles subscriptions, refunds and billing issues.",
     "name": "customer-billing-ops",
-    "stage": "Cross-functional",
-    "rule": "tie",
+    "stage": "Operations",
+    "rule": "editorial",
     "cues": [
       "churn",
       "operations"
@@ -6294,7 +6294,7 @@
     "evidence": []
   },
   {
-    "reason": "Investigates customer needs and market segments.",
+    "reason": "Researches customer motivations and barriers.",
     "name": "customer-psychographic-profiler",
     "stage": "Discovery",
     "rule": "editorial",
@@ -6344,7 +6344,7 @@
     ]
   },
   {
-    "reason": "Implements application architecture patterns.",
+    "reason": "Covers Flutter state and async programming.",
     "name": "dart-flutter-patterns",
     "stage": "Build",
     "rule": "editorial",
@@ -6472,10 +6472,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Develops database schemas and migrations.",
     "name": "database",
-    "stage": "Cross-functional",
-    "rule": "tie",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [
       "operations",
       "design"
@@ -6499,7 +6499,7 @@
     ]
   },
   {
-    "reason": "Designs a software interface or data model rather than a visual layout.",
+    "reason": "Chooses schemas, indexes and persistence tools.",
     "name": "database-design",
     "stage": "Build",
     "rule": "editorial",
@@ -6577,10 +6577,10 @@
     "evidence": []
   },
   {
-    "reason": "Designs a software interface or data model rather than a visual layout.",
+    "reason": "",
     "name": "ddd-strategic-design",
-    "stage": "Build",
-    "rule": "editorial",
+    "stage": "Design",
+    "rule": "keywords",
     "cues": [
       "design"
     ],
@@ -6621,10 +6621,10 @@
     "evidence": []
   },
   {
-    "reason": "",
+    "reason": "Diagnoses an error and implements a fix.",
     "name": "debugger",
-    "stage": "Cross-functional",
-    "rule": "tie",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [
       "test",
       "implement"
@@ -6751,10 +6751,10 @@
     ]
   },
   {
-    "reason": "Captures the intended outcome or decisions before implementation.",
+    "reason": "",
     "name": "define-goal",
-    "stage": "Planning",
-    "rule": "editorial",
+    "stage": "Cross-functional",
+    "rule": "no cue",
     "cues": [],
     "category": "",
     "source": "openai/skills",
@@ -6831,10 +6831,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Enforces quality checks before completion.",
     "name": "delivery-gate",
-    "stage": "Cross-functional",
-    "rule": "no cue",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [],
     "category": "",
     "source": "affaan-m/ECC",
@@ -7158,10 +7158,10 @@
     ]
   },
   {
-    "reason": "Checks an existing implementation for accessibility or contrast problems.",
+    "reason": "",
     "name": "design-token-contrast",
-    "stage": "Quality",
-    "rule": "editorial",
+    "stage": "Design",
+    "rule": "keywords",
     "cues": [
       "design"
     ],
@@ -7436,7 +7436,7 @@
     "evidence": []
   },
   {
-    "reason": "Implements application runtime behavior.",
+    "reason": "Implements background tasks in Django.",
     "name": "django-celery",
     "stage": "Build",
     "rule": "editorial",
@@ -7470,7 +7470,7 @@
     ]
   },
   {
-    "reason": "Implements application architecture patterns.",
+    "reason": "Implements Django APIs and persistence.",
     "name": "django-patterns",
     "stage": "Build",
     "rule": "editorial",
@@ -7622,10 +7622,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Configures containers for local development.",
     "name": "docker-patterns",
-    "stage": "Cross-functional",
-    "rule": "tie",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [
       "testing",
       "planning"
@@ -8474,10 +8474,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Manages routine mailbox triage and follow-up.",
     "name": "email-ops",
-    "stage": "Cross-functional",
-    "rule": "no cue",
+    "stage": "Operations",
+    "rule": "editorial",
     "cues": [],
     "category": "",
     "source": "affaan-m/ECC",
@@ -8775,10 +8775,10 @@
     ]
   },
   {
-    "reason": "Implements application runtime behavior.",
+    "reason": "",
     "name": "error-handling",
-    "stage": "Build",
-    "rule": "editorial",
+    "stage": "Cross-functional",
+    "rule": "no cue",
     "cues": [],
     "category": "",
     "source": "affaan-m/ECC",
@@ -8848,7 +8848,7 @@
     ]
   },
   {
-    "reason": "Evaluates the behavior of software or an agent.",
+    "reason": "Defines capability and regression evaluations.",
     "name": "eval-harness",
     "stage": "Quality",
     "rule": "editorial",
@@ -9173,10 +9173,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Structures FastAPI services and dependencies.",
     "name": "fastapi-patterns",
-    "stage": "Quality",
-    "rule": "keywords",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [
       "testing",
       "pytest",
@@ -9445,10 +9445,10 @@
     ]
   },
   {
-    "reason": "Produces interface design assets.",
+    "reason": "",
     "name": "figma-use",
-    "stage": "Design",
-    "rule": "editorial",
+    "stage": "Cross-functional",
+    "rule": "tie",
     "cues": [
       "figma",
       "debug",
@@ -9479,10 +9479,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Manages billing and refund workflows.",
     "name": "finance-billing-ops",
-    "stage": "Build",
-    "rule": "keywords",
+    "stage": "Operations",
+    "rule": "editorial",
     "cues": [
       "code"
     ],
@@ -9561,10 +9561,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Implements cross-platform Flutter applications.",
     "name": "flutter-expert",
-    "stage": "Launch",
-    "rule": "keywords",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [
       "deployment"
     ],
@@ -9587,10 +9587,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Integrates on-device language models.",
     "name": "foundation-models-on-device",
-    "stage": "Cross-functional",
-    "rule": "no cue",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [],
     "category": "",
     "source": "affaan-m/ECC",
@@ -9723,10 +9723,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Enforces frontend performance budgets in CI.",
     "name": "frontend-lighthouse",
-    "stage": "Build",
-    "rule": "keywords",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [
       "frontend"
     ],
@@ -10114,10 +10114,10 @@
     ]
   },
   {
-    "reason": "Inspects changes and failing checks in a code review.",
+    "reason": "",
     "name": "gh-address-comments",
-    "stage": "Quality",
-    "rule": "editorial",
+    "stage": "Cross-functional",
+    "rule": "no cue",
     "cues": [],
     "category": "",
     "source": "openai/skills",
@@ -10142,7 +10142,7 @@
     ]
   },
   {
-    "reason": "Inspects changes and failing checks in a code review.",
+    "reason": "Investigates failed pull request checks.",
     "name": "gh-fix-ci",
     "stage": "Quality",
     "rule": "editorial",
@@ -10203,10 +10203,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Validates stored files against Git LFS pointers.",
     "name": "git-lfs-pointer-payload-audit",
-    "stage": "Build",
-    "rule": "source category",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [],
     "category": "version-control",
     "source": "sickn33/agentic-awesome-skills",
@@ -10253,10 +10253,10 @@
     ]
   },
   {
-    "reason": "Checks the contents of a distributable release archive.",
+    "reason": "",
     "name": "git-submodule-release-archive-coverage",
-    "stage": "Launch",
-    "rule": "editorial",
+    "stage": "Cross-functional",
+    "rule": "tie",
     "cues": [
       "release",
       "coverage"
@@ -10280,10 +10280,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Detects cross-platform file naming conflicts.",
     "name": "git-tree-path-portability-audit",
-    "stage": "Build",
-    "rule": "source category",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [],
     "category": "version-control",
     "source": "sickn33/agentic-awesome-skills",
@@ -10525,10 +10525,10 @@
     "evidence": []
   },
   {
-    "reason": "",
+    "reason": "Applies programming patterns in GDScript.",
     "name": "godot-patterns",
-    "stage": "Design",
-    "rule": "keywords",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [
       "design"
     ],
@@ -10710,7 +10710,7 @@
     ]
   },
   {
-    "reason": "Implements application runtime behavior.",
+    "reason": "Implements server shutdown behavior.",
     "name": "graceful-shutdown",
     "stage": "Build",
     "rule": "editorial",
@@ -10856,10 +10856,10 @@
     ]
   },
   {
-    "reason": "Captures lessons from completed work rather than measuring customer growth.",
+    "reason": "",
     "name": "growth-log",
-    "stage": "Cross-functional",
-    "rule": "editorial",
+    "stage": "Growth",
+    "rule": "keywords",
     "cues": [
       "growth"
     ],
@@ -10904,7 +10904,7 @@
     ]
   },
   {
-    "reason": "Implements application architecture patterns.",
+    "reason": "Implements gRPC services in Go.",
     "name": "grpc-golang",
     "stage": "Build",
     "rule": "editorial",
@@ -11326,10 +11326,10 @@
     ]
   },
   {
-    "reason": "Manages service reliability and infrastructure.",
+    "reason": "",
     "name": "homelab-network-readiness",
-    "stage": "Operations",
-    "rule": "editorial",
+    "stage": "Planning",
+    "rule": "keywords",
     "cues": [
       "planning"
     ],
@@ -11348,10 +11348,10 @@
     "evidence": []
   },
   {
-    "reason": "Manages service reliability and infrastructure.",
+    "reason": "",
     "name": "homelab-network-setup",
-    "stage": "Operations",
-    "rule": "editorial",
+    "stage": "Planning",
+    "rule": "keywords",
     "cues": [
       "planning"
     ],
@@ -11613,10 +11613,10 @@
     "evidence": []
   },
   {
-    "reason": "",
+    "reason": "Tests HTTP response codes.",
     "name": "http-status-code-tester",
-    "stage": "Build",
-    "rule": "keywords",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [
       "code"
     ],
@@ -11793,10 +11793,10 @@
     "evidence": []
   },
   {
-    "reason": "",
+    "reason": "Checks recurring calendar events against a standard.",
     "name": "icalendar-recurrence-audit",
-    "stage": "Cross-functional",
-    "rule": "no cue",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [],
     "category": "productivity",
     "source": "sickn33/agentic-awesome-skills",
@@ -11819,10 +11819,10 @@
     ]
   },
   {
-    "reason": "Manages service reliability and infrastructure.",
+    "reason": "",
     "name": "iceberg-snapshot-maintenance-review",
-    "stage": "Operations",
-    "rule": "editorial",
+    "stage": "Growth",
+    "rule": "keywords",
     "cues": [
       "retention"
     ],
@@ -11918,10 +11918,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Turns an idea into a product implementation plan.",
     "name": "idea-to-blueprint",
-    "stage": "Build",
-    "rule": "keywords",
+    "stage": "Planning",
+    "rule": "editorial",
     "cues": [
       "build",
       "coding"
@@ -12647,7 +12647,7 @@
     ]
   },
   {
-    "reason": "Produces interface design assets.",
+    "reason": "Creates app icon assets.",
     "name": "ios-icon-gen",
     "stage": "Design",
     "rule": "editorial",
@@ -12753,10 +12753,10 @@
     "evidence": []
   },
   {
-    "reason": "Implements agent or retrieval infrastructure.",
+    "reason": "",
     "name": "iterative-retrieval",
-    "stage": "Build",
-    "rule": "editorial",
+    "stage": "Cross-functional",
+    "rule": "no cue",
     "cues": [],
     "category": "",
     "source": "affaan-m/ECC",
@@ -13017,7 +13017,7 @@
     "evidence": []
   },
   {
-    "reason": "Implements application architecture patterns.",
+    "reason": "Maps entities and transactions in Hibernate.",
     "name": "jpa-patterns",
     "stage": "Build",
     "rule": "editorial",
@@ -13121,10 +13121,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Measures behavior under load.",
     "name": "k6-load-testing",
-    "stage": "Launch",
-    "rule": "keywords",
+    "stage": "Quality",
+    "rule": "editorial",
     "cues": [
       "ci cd"
     ],
@@ -13270,10 +13270,10 @@
     "evidence": []
   },
   {
-    "reason": "",
+    "reason": "Implements Kotlin database access.",
     "name": "kotlin-exposed-patterns",
-    "stage": "Cross-functional",
-    "rule": "no cue",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [],
     "category": "",
     "source": "affaan-m/ECC",
@@ -13294,10 +13294,10 @@
     ]
   },
   {
-    "reason": "",
+    "reason": "Implements Ktor server routes and plugins.",
     "name": "kotlin-ktor-patterns",
-    "stage": "Quality",
-    "rule": "keywords",
+    "stage": "Build",
+    "rule": "editorial",
     "cues": [
       "test",
       "testing",

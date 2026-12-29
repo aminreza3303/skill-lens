@@ -1,183 +1,267 @@
 {
   "accesslint-audit": [
     "Quality",
-    "Checks an existing implementation for accessibility or contrast problems."
+    "Audits pages against accessibility rules."
   ],
   "accesslint-diff": [
     "Quality",
-    "Checks an existing implementation for accessibility or contrast problems."
+    "Detects new accessibility violations."
+  ],
+  "agent-architecture-audit": [
+    "Quality",
+    "Audits agent architecture for defects."
   ],
   "agent-eval": [
     "Quality",
-    "Evaluates the behavior of software or an agent."
+    "Compares agent performance on shared tasks."
   ],
   "agent-harness-construction": [
     "Build",
-    "Implements agent or retrieval infrastructure."
+    "Defines agent tools and observation formats."
   ],
-  "ai-blog-intro-writer": [
-    "Growth",
-    "Creates marketing content for audience acquisition."
+  "ai-native-cli": [
+    "Build",
+    "Specifies machine-readable CLI behavior."
   ],
-  "ai-code-generation-guardrails": [
+  "airflow-dag-patterns": [
+    "Build",
+    "Implements Airflow data pipelines."
+  ],
+  "android-apk-split-signing-consistency-audit": [
     "Quality",
-    "Evaluates the behavior of software or an agent."
-  ],
-  "ai-content-outline-generator": [
-    "Growth",
-    "Creates marketing content for audience acquisition."
+    "Checks consistency across Android packages."
   ],
   "android-clean-architecture": [
     "Build",
-    "Implements application architecture patterns."
+    "Structures Android modules and dependencies."
   ],
   "android_ui_verification": [
     "Quality",
-    "Evaluates the behavior of software or an agent."
+    "Runs end-to-end UI checks on an emulator."
   ],
   "angular-developer": [
     "Build",
-    "Implements application architecture patterns."
+    "Generates Angular components and applications."
   ],
   "api-design": [
     "Build",
-    "Designs a software interface or data model rather than a visual layout."
+    "Defines REST endpoints and response behavior."
   ],
   "api-design-principles": [
     "Build",
-    "Designs a software interface or data model rather than a visual layout."
+    "Structures REST and GraphQL interfaces."
   ],
-  "architecture-decision-records": [
-    "Planning",
-    "Captures the intended outcome or decisions before implementation."
+  "audit-agent-run-evidence": [
+    "Quality",
+    "Verifies evidence for claimed task completion."
   ],
-  "autonomous-agent-harness": [
+  "avro-schema-evolution-audit": [
+    "Quality",
+    "Tests compatibility between Avro schemas."
+  ],
+  "axum-development": [
     "Build",
-    "Implements agent or retrieval infrastructure."
+    "Implements HTTP services in Rust."
   ],
   "azure-monitor-audit": [
     "Operations",
-    "Manages service reliability and infrastructure."
+    "Routes infrastructure logs for monitoring."
   ],
-  "blog-title-generator": [
-    "Growth",
-    "Creates marketing content for audience acquisition."
+  "bagit-declaration-encoding-audit": [
+    "Quality",
+    "Validates file declaration encoding."
+  ],
+  "bagit-fetch-completeness-review": [
+    "Quality",
+    "Checks completeness of fetched files."
+  ],
+  "bagit-payload-fixity-verification": [
+    "Quality",
+    "Verifies payload integrity against a digest."
+  ],
+  "bagit-payload-oxum-audit": [
+    "Quality",
+    "Validates payload byte and stream counts."
   ],
   "boring-marketing-audience-research": [
     "Discovery",
-    "Investigates customer needs and market segments."
+    "Investigates audience needs in public conversations."
   ],
   "bug-hunter": [
-    "Quality",
-    "Evaluates the behavior of software or an agent."
+    "Build",
+    "Finds and fixes software defects."
+  ],
+  "bun-runtime": [
+    "Build",
+    "Configures the Bun toolchain."
   ],
   "business-continuity": [
     "Operations",
-    "Manages service reliability and infrastructure."
+    "Plans continuity during disruptions."
+  ],
+  "codebase-audit-pre-push": [
+    "Quality",
+    "Audits repository changes before push."
+  ],
+  "competitive-platform-analysis": [
+    "Discovery",
+    "Identifies competitors and maps the market."
+  ],
+  "compose-multiplatform-patterns": [
+    "Build",
+    "Implements application state and navigation."
+  ],
+  "conductor-validator": [
+    "Quality",
+    "Checks project artifacts for consistency."
   ],
   "content-hash-cache-pattern": [
     "Build",
-    "Implements application runtime behavior."
+    "Adds caching based on file content."
   ],
   "conventional-commit-review": [
-    "Quality",
-    "Inspects changes and failing checks in a code review."
+    "Build",
+    "Drafts commit messages from staged changes."
   ],
-  "crosspost": [
+  "convex": [
+    "Build",
+    "Implements a reactive application backend."
+  ],
+  "cost-aware-llm-pipeline": [
+    "Build",
+    "Implements model routing and request budgets."
+  ],
+  "cross-platform-contract-propagation-audit": [
+    "Quality",
+    "Checks contract consistency across platforms."
+  ],
+  "ctr-predictor": [
     "Growth",
-    "Creates marketing content for audience acquisition."
+    "Estimates click-through performance."
+  ],
+  "customer-billing-ops": [
+    "Operations",
+    "Handles subscriptions, refunds and billing issues."
   ],
   "customer-psychographic-profiler": [
     "Discovery",
-    "Investigates customer needs and market segments."
+    "Researches customer motivations and barriers."
   ],
   "dart-flutter-patterns": [
     "Build",
-    "Implements application architecture patterns."
+    "Covers Flutter state and async programming."
+  ],
+  "database": [
+    "Build",
+    "Develops database schemas and migrations."
   ],
   "database-design": [
     "Build",
-    "Designs a software interface or data model rather than a visual layout."
+    "Chooses schemas, indexes and persistence tools."
   ],
-  "ddd-strategic-design": [
+  "debugger": [
     "Build",
-    "Designs a software interface or data model rather than a visual layout."
+    "Diagnoses an error and implements a fix."
   ],
-  "define-goal": [
-    "Planning",
-    "Captures the intended outcome or decisions before implementation."
-  ],
-  "design-token-contrast": [
+  "delivery-gate": [
     "Quality",
-    "Checks an existing implementation for accessibility or contrast problems."
+    "Enforces quality checks before completion."
   ],
   "django-celery": [
     "Build",
-    "Implements application runtime behavior."
+    "Implements background tasks in Django."
   ],
   "django-patterns": [
     "Build",
-    "Implements application architecture patterns."
+    "Implements Django APIs and persistence."
   ],
-  "error-handling": [
+  "docker-patterns": [
     "Build",
-    "Implements application runtime behavior."
+    "Configures containers for local development."
+  ],
+  "email-ops": [
+    "Operations",
+    "Manages routine mailbox triage and follow-up."
   ],
   "eval-harness": [
     "Quality",
-    "Evaluates the behavior of software or an agent."
+    "Defines capability and regression evaluations."
   ],
-  "figma-use": [
-    "Design",
-    "Produces interface design assets."
+  "fastapi-patterns": [
+    "Build",
+    "Structures FastAPI services and dependencies."
   ],
-  "gh-address-comments": [
+  "finance-billing-ops": [
+    "Operations",
+    "Manages billing and refund workflows."
+  ],
+  "flutter-expert": [
+    "Build",
+    "Implements cross-platform Flutter applications."
+  ],
+  "foundation-models-on-device": [
+    "Build",
+    "Integrates on-device language models."
+  ],
+  "frontend-lighthouse": [
     "Quality",
-    "Inspects changes and failing checks in a code review."
+    "Enforces frontend performance budgets in CI."
   ],
   "gh-fix-ci": [
     "Quality",
-    "Inspects changes and failing checks in a code review."
+    "Investigates failed pull request checks."
   ],
-  "git-submodule-release-archive-coverage": [
-    "Launch",
-    "Checks the contents of a distributable release archive."
+  "git-lfs-pointer-payload-audit": [
+    "Quality",
+    "Validates stored files against Git LFS pointers."
+  ],
+  "git-tree-path-portability-audit": [
+    "Quality",
+    "Detects cross-platform file naming conflicts."
+  ],
+  "godot-patterns": [
+    "Build",
+    "Applies programming patterns in GDScript."
   ],
   "graceful-shutdown": [
     "Build",
-    "Implements application runtime behavior."
-  ],
-  "growth-log": [
-    "Cross-functional",
-    "Captures lessons from completed work rather than measuring customer growth."
+    "Implements server shutdown behavior."
   ],
   "grpc-golang": [
     "Build",
-    "Implements application architecture patterns."
+    "Implements gRPC services in Go."
   ],
-  "homelab-network-readiness": [
-    "Operations",
-    "Manages service reliability and infrastructure."
+  "http-status-code-tester": [
+    "Quality",
+    "Tests HTTP response codes."
   ],
-  "homelab-network-setup": [
-    "Operations",
-    "Manages service reliability and infrastructure."
+  "icalendar-recurrence-audit": [
+    "Quality",
+    "Checks recurring calendar events against a standard."
   ],
-  "iceberg-snapshot-maintenance-review": [
-    "Operations",
-    "Manages service reliability and infrastructure."
+  "idea-to-blueprint": [
+    "Planning",
+    "Turns an idea into a product implementation plan."
   ],
   "ios-icon-gen": [
     "Design",
-    "Produces interface design assets."
-  ],
-  "iterative-retrieval": [
-    "Build",
-    "Implements agent or retrieval infrastructure."
+    "Creates app icon assets."
   ],
   "jpa-patterns": [
     "Build",
-    "Implements application architecture patterns."
+    "Maps entities and transactions in Hibernate."
+  ],
+  "k6-load-testing": [
+    "Quality",
+    "Measures behavior under load."
+  ],
+  "kotlin-exposed-patterns": [
+    "Build",
+    "Implements Kotlin database access."
+  ],
+  "kotlin-ktor-patterns": [
+    "Build",
+    "Implements Ktor server routes and plugins."
   ],
   "kubernetes-crd-storage-version-audit": [
     "Operations",

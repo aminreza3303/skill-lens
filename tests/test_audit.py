@@ -49,3 +49,8 @@ class AuditTests(unittest.TestCase):
             self.assertEqual(csvrow["url"], row["url"])
             self.assertEqual(csvrow["stage"], row["stage"])
             self.assertEqual([csvrow[k] for k in HOSTS], list(row["compat"].values()))
+
+    def test_stage_review_is_consistent(self):
+        fixes = json.loads((ROOT / "data/stage-review.json").read_text())
+        final = {r["name"]: [r["stage"], r["reason"]] for r in self.rows if r["rule"] == "editorial"}
+        self.assertEqual(fixes, final)
