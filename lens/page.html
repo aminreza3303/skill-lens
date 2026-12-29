@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Skill Lens · Local skill search</title>
+<style>{{style.css}}</style>
+</head>
+<body>
+<header>
+  <strong><svg width="31" height="31" viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="currentColor" stroke-width="3"/><path d="M21 21L30 30M8 13H18M13 8V18" stroke="currentColor" stroke-width="3"/></svg>Skill Lens</strong>
+  <div id="tag"></div>
+</header>
+<main>
+<h1>Which skill fits the task?</h1>
+<p id="count"></p>
+<div class="toolbar">
+  <input type="search" id="query" aria-label="Search by name or task" placeholder="Search names and descriptions" autocomplete="off" spellcheck="false">
+  <select aria-label="Source" id="source"><option value="">All sources</option></select>
+  <select aria-label="Ranking rule" id="method">
+    <option value="bm25">BM25</option><option value="overlap">Word overlap</option>
+  </select>
+</div>
+<div id="examples"></div>
+<div class="columns">
+  <section><div class="row"><h2 id="results" aria-live="polite"></h2><span id="metric"></span></div><div id="list"></div></section>
+  <aside id="detail"></aside>
+</div>
+<footer>Search runs in this tab. Selecting a skill only shows its metadata. <a href="https://github.com/aminreza3303/skill-lens" target="_blank" rel="noreferrer">Source &amp; evaluation ↗</a></footer>
+</main>
+<script id="data" type="application/json">{{inventory}}</script>
+<script>{{rank.js}}</script>
+<script>{{app.js}}</script>
+</body>
+</html>

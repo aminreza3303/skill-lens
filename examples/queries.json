@@ -1,0 +1,18 @@
+[
+  {"query": "Add pytest fixtures for our API client", "expected": "pytest-builder"},
+  {"query": "Tests pass locally but sometimes fail in CI", "expected": "flake-hunter"},
+  {"query": "Where is this Python traceback coming from?", "expected": "trace-reader"},
+  {"query": "Check if the new API response breaks existing clients", "expected": "contract-diff"},
+  {"query": "Compare retrieval quality using recall and MRR", "expected": "search-scorecard"},
+  {"query": "How do I split a manual before embedding it?", "expected": "chunk-planner"},
+  {"query": "Combine keyword and vector search", "expected": "hybrid-search"},
+  {"query": "Does the evidence support each claim in this answer?", "expected": "citation-check"},
+  {"query": "Grade two prompt versions for quality and cost", "expected": "prompt-trials"},
+  {"query": "Catch duplicate rows in the daily CSV export", "expected": "schema-watch"},
+  {"query": "Why is my PostgreSQL query so slow?", "expected": "query-plan"},
+  {"query": "Which signup step loses the most users?", "expected": "funnel-report"},
+  {"query": "How many customers came back a week after signup?", "expected": "cohort-retention"},
+  {"query": "Is the conversion lift in our A/B test significant?", "expected": "experiment-readout"},
+  {"query": "Can someone navigate the dialog using only a keyboard?", "expected": "keyboard-audit"},
+  {"query": "Compare screenshots before and after the CSS fix", "expected": "pixel-diff"}
+]

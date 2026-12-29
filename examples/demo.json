@@ -1,0 +1,134 @@
+[
+  {
+    "name": "pytest-builder",
+    "description": "Write Python unit tests with pytest. Build reusable fixtures, parametrize boundary cases and mock calls to an external API.",
+    "sources": ["Juniper Lab", "Harbor Tools"],
+    "paths": []
+  },
+  {
+    "name": "flake-hunter",
+    "description": "Debug intermittent test failures in CI. Replay random seeds, isolate test order dependencies and compare local runs with the build runner.",
+    "sources": ["Harbor Tools"],
+    "paths": []
+  },
+  {
+    "name": "trace-reader",
+    "description": "Trace a Python exception from the traceback to the failing function. Reproduce the crash with minimal input and suggest a regression test.",
+    "sources": ["Juniper Lab"],
+    "paths": []
+  },
+  {
+    "name": "cpu-profile",
+    "description": "Profile slow Python code with sampling and flame graphs. Find hot functions and benchmark a change against a representative workload.",
+    "sources": ["Juniper Lab"],
+    "paths": []
+  },
+  {
+    "name": "contract-diff",
+    "description": "Compare two OpenAPI schemas for breaking API changes. Flag renamed fields, new required parameters and incompatible response types before release.",
+    "sources": ["Harbor Tools"],
+    "paths": []
+  },
+  {
+    "name": "http-replay",
+    "description": "Reproduce a failed API request in a local test environment. Replay HTTP traffic with redacted headers and inspect status codes and response bodies.",
+    "sources": ["Harbor Tools"],
+    "paths": []
+  },
+  {
+    "name": "search-scorecard",
+    "description": "Evaluate ranked search results against labeled queries. Compare retrieval systems using recall, MRR and precision at k. Inspect missed documents.",
+    "sources": ["Juniper Lab", "Elm Index"],
+    "paths": []
+  },
+  {
+    "name": "chunk-planner",
+    "description": "Split long documents into passages for retrieval. Preserve headings, choose chunk overlap and check token counts before embedding.",
+    "sources": ["Elm Index"],
+    "paths": []
+  },
+  {
+    "name": "hybrid-search",
+    "description": "Build a search pipeline that combines BM25 keyword retrieval and dense vector similarity. Merge ranked results with reciprocal rank fusion.",
+    "sources": ["Elm Index"],
+    "paths": []
+  },
+  {
+    "name": "citation-check",
+    "description": "Check whether generated answers are supported by their cited passages. Mark unsupported claims and highlight missing evidence from retrieved documents.",
+    "sources": ["Elm Index"],
+    "paths": []
+  },
+  {
+    "name": "prompt-trials",
+    "description": "Run a fixed evaluation set against two prompt versions. Grade answer quality with a rubric and compare latency and token cost by task.",
+    "sources": ["Juniper Lab"],
+    "paths": []
+  },
+  {
+    "name": "schema-watch",
+    "description": "Detect schema drift in incoming CSV files. Find unexpected columns, missing values, duplicate rows and data type changes before import.",
+    "sources": ["Copper Metrics"],
+    "paths": []
+  },
+  {
+    "name": "query-plan",
+    "description": "Debug slow SQL queries in PostgreSQL. Read EXPLAIN ANALYZE output, inspect sequential scans and compare index choices.",
+    "sources": ["Copper Metrics", "Harbor Tools"],
+    "paths": []
+  },
+  {
+    "name": "migration-review",
+    "description": "Review database migration scripts for long locks and unsafe backfills. Plan a staged schema change with a rollback path.",
+    "sources": ["Harbor Tools"],
+    "paths": []
+  },
+  {
+    "name": "funnel-report",
+    "description": "Measure conversion between events in a product funnel. Find where users drop out of signup and break down results by acquisition channel.",
+    "sources": ["Copper Metrics"],
+    "paths": []
+  },
+  {
+    "name": "cohort-retention",
+    "description": "Group users by signup week and chart retention over time. Compare repeat activity across cohorts and explain gaps in event tracking.",
+    "sources": ["Copper Metrics"],
+    "paths": []
+  },
+  {
+    "name": "experiment-readout",
+    "description": "Analyze an A/B test for a product change. Check sample balance and estimate conversion lift with confidence intervals.",
+    "sources": ["Copper Metrics"],
+    "paths": []
+  },
+  {
+    "name": "layout-review",
+    "description": "Review responsive page design at mobile and desktop widths. Check visual hierarchy, typography, spacing and alignment against the design brief.",
+    "sources": ["Paper Kite"],
+    "paths": []
+  },
+  {
+    "name": "keyboard-audit",
+    "description": "Test web accessibility without a mouse. Check keyboard navigation, focus order, dialog traps and labels for screen readers.",
+    "sources": ["Paper Kite"],
+    "paths": []
+  },
+  {
+    "name": "pixel-diff",
+    "description": "Compare browser screenshots against a visual baseline. Detect layout regression after a CSS change and isolate differences across viewport sizes.",
+    "sources": ["Paper Kite", "Harbor Tools"],
+    "paths": []
+  },
+  {
+    "name": "incident-timeline",
+    "description": "Reconstruct a production outage from alerts, logs and deployment events. Summarize customer impact, recovery steps and unresolved questions.",
+    "sources": ["Harbor Tools"],
+    "paths": []
+  },
+  {
+    "name": "release-notes",
+    "description": "Draft release notes from merged changes. Group user-facing fixes, describe new features and call out migration steps for breaking changes.",
+    "sources": ["Paper Kite"],
+    "paths": []
+  }
+]
