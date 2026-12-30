@@ -50,7 +50,7 @@ function details(panel,r) {
   link.target='_blank'
   link.rel='noopener noreferrer'
 }
-function refresh(reset=true) {
+function refresh({reset=true, skill}={}) {
   if(reset) page=0
   const query=el('search').value.toLowerCase().trim().split(/\s+/)
   const base=rows.filter(r=>{
@@ -62,6 +62,11 @@ function refresh(reset=true) {
   })
   drawBars(base)
   const visible=selected ? base.filter(r=>r.compat[selected.host]===selected.state) : base
+  let linkedButton
+  if (skill) {
+    const index=visible.findIndex(r=>r.name===skill)
+    if (index>=0) page=Math.floor(index/pageSize)
+  }
   el('active').hidden=!selected
   if (selected) el('active').textContent=hosts[selected.host]+' · '+labels[selected.state]+' ×'
   el('total').textContent=visible.length ? visible.length+' results · Select a row for evidence' : 'No matches. Clear filters to start over.'
@@ -69,6 +74,7 @@ function refresh(reset=true) {
   table.replaceChildren()
   for (const r of visible.slice(page*pageSize,(page+1)*pageSize)) {
     const button=add(table,'button','','entry')
+    if (r.name===skill) linkedButton=button
     const name=add(button,'span',r.name)
     add(name,'small',r.stage)
     for (const host of Object.keys(hosts)) add(button,'span',labels[r.compat[host]],r.compat[host])
@@ -85,10 +91,11 @@ function refresh(reset=true) {
   el('page').textContent=pages ? (page+1)+' / '+pages : ''
   el('prev').disabled=page===0
   el('next').disabled=page+1>=pages
+  return linkedButton
 }
 function turn(delta) {
   page+=delta
-  refresh(false)
+  refresh({reset:false})
   el('head').scrollIntoView()
 }
 try {
@@ -104,11 +111,11 @@ try {
   el('next').onclick=()=>turn(1)
   const skill=new URLSearchParams(location.search).get('skill')
   if (skill) el('search').value=skill
-  refresh()
+  const button=refresh({skill})
   el('content').hidden=false
-  if (skill) {
-    const button=[...document.querySelectorAll('.entry')].find(btn=>btn.firstChild.firstChild.textContent===skill)
-    if (button) { button.click(); button.scrollIntoView({block:'center'}) }
+  if (button) {
+    button.click()
+    button.scrollIntoView({block:'center'})
   }
 } catch (error) {
   el('error').hidden=false

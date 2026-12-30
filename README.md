@@ -14,6 +14,19 @@ I checked 1,000 public skills by reading their instructions and scanning the acc
 | OpenAI Codex | 216 | 660 | 124 |
 | Antigravity | 216 | 647 | 137 |
 
+### Which files change status?
+
+[Compare any two environments](https://aminreza3303.github.io/skill-lens/compare.html). Choose a product stage, select a cell to inspect the skills behind it, or swap direction to follow the same set of files back.
+
+Moving from Claude Code to Codex adds 88 entries to the review total. **122 files actually change status.** The net change hides two groups.
+
+| Status change | Skills | Example to check |
+| --- | ---: | --- |
+| [Setup → Review](https://aminreza3303.github.io/skill-lens/compare.html?from=claude&to=codex&cell=setup-review) | 105 | [Figma implementation](https://aminreza3303.github.io/skill-lens/?skill=figma-implement-design) mentions Claude on line 18. |
+| [Review → Setup](https://aminreza3303.github.io/skill-lens/compare.html?from=claude&to=codex&cell=review-setup) | 17 | [Jupyter Notebook](https://aminreza3303.github.io/skill-lens/?skill=jupyter-notebook) references Codex on line 30. |
+
+The other 878 keep their status. The comparison uses the [same inventory](docs/skills.json) on both sides. A lower review level still leaves any runtime and credential checks in place.
+
 A shared instruction format can hide dependencies on one host. Open [Playwright](https://aminreza3303.github.io/skill-lens/?skill=playwright). The OpenAI skill uses a Codex-specific path. Check the runtime on Codex and map that path on other hosts.
 
 There are false positives too. [Figma implementation](https://aminreza3303.github.io/skill-lens/?skill=figma-implement-design) mentions a Claude-specific filename in a conditional instruction. The rule flags the mention even though some tasks never use that branch. Check the cited line before discarding a skill.

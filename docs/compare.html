@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare environments · Skill Lens</title>
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="atlas.css">
+<link rel="stylesheet" href="moves.css">
+<script type="module" src="compare.mjs"></script>
+</head>
+<body>
+<header>
+  <strong><img src="icon.svg" width="32" height="32" alt="">Skill Lens</strong>
+  <nav><a href="./">Catalog</a><a href="https://github.com/aminreza3303/skill-lens#method">Method ↗</a></nav>
+</header>
+<main>
+<h1>What changes when you switch hosts?</h1>
+<p class="intro">Compare the same skills in two environments. Each count comes from a static scan of instructions and code. No skills were executed.</p>
+<p id="status" role="status">Loading the catalog…</p>
+<div id="work" hidden>
+<div class="chooser">
+  <label>From<select id="from"></select></label>
+  <button id="swap" aria-label="Swap environments">⇄</button>
+  <label>To<select id="to"></select></label>
+  <label>Product stage<select id="stage"><option value="">All stages</option></select></label>
+</div>
+<section id="compare">
+<h2 id="summary" aria-live="polite"></h2>
+<p id="counts"></p>
+<table>
+<caption id="caption"></caption>
+<thead><tr><th>From ↓ / To →</th><th>Candidate</th><th>Setup</th><th>Review</th></tr></thead>
+<tbody id="matrix"></tbody>
+</table>
+<p id="guide">Select a count to see the files. Candidate means no marker matched. Setup flags dependencies. Review flags host references or metadata issues. A changed label is a reason to check the source.</p>
+</section>
+<div class="top results"><h2 id="heading"></h2><a id="share">Link to this view</a></div>
+<p class="hint">Open a skill for all signals and the pinned source file.</p>
+<ul id="skills" class="grid"></ul>
+<button id="more" hidden>Show more ↓</button>
+</div>
+</main>
+<footer><a href="./">Browse the catalog</a><a href="skills.json">JSON</a><a href="skills.csv">CSV</a></footer>
+</body></html>
