@@ -25,6 +25,10 @@ Moving from Claude Code to Codex adds 88 entries to the review total. **122 file
 | [Setup → Review](https://aminreza3303.github.io/skill-lens/compare.html?from=claude&to=codex&cell=setup-review) | 105 | [Figma implementation](https://aminreza3303.github.io/skill-lens/?skill=figma-implement-design) mentions Claude on line 18. |
 | [Review → Setup](https://aminreza3303.github.io/skill-lens/compare.html?from=claude&to=codex&cell=review-setup) | 17 | [Jupyter Notebook](https://aminreza3303.github.io/skill-lens/?skill=jupyter-notebook) references Codex on line 30. |
 
+Use **All changes CSV** to get both groups in one file. Use **Selection CSV** for the full selected cell, including skills beyond the first 20. Both exports respect the product stage. For example, [Build skills moving from Codex to Antigravity](https://aminreza3303.github.io/skill-lens/compare.html?from=codex&to=antigravity&cell=setup-review&stage=Build) gives six new reviews and three changes in the opposite direction.
+
+Each row includes both statuses, the source commit link and the matching evidence. A reviewer can record an owner, a decision and notes in the downloaded sheet. The browser builds the file locally.
+
 The other 878 keep their status. The comparison uses the [same inventory](docs/skills.json) on both sides. A lower review level still leaves any runtime and credential checks in place.
 
 A shared instruction format can hide dependencies on one host. Open [Playwright](https://aminreza3303.github.io/skill-lens/?skill=playwright). The OpenAI skill uses a Codex-specific path. Check the runtime on Codex and map that path on other hosts.
@@ -86,6 +90,8 @@ python -m unittest discover -s tests
 git diff --exit-code -- docs/skills.csv docs/skills.json docs/summary.json
 python -m http.server 8080 --bind 127.0.0.1 --directory docs
 ```
+
+Run the browser logic tests with `node --test tests/rank.test.js tests/*.test.mjs` on Node.js 20+.
 
 The [automated checks](https://github.com/aminreza3303/skill-lens/actions/workflows/ci.yml) compare all 16 CSV columns with the JSON export for every skill. They check each citation against that skill’s pinned file list and validate line number formatting. They don’t fetch the upstream text or verify what a cited line says.
 

@@ -1,4 +1,5 @@
 import { compareHosts } from './moves.mjs'
+import { reviewCSV } from './review-sheet.mjs'
 
 const hosts = { claude: 'Claude Code', codex: 'Codex', antigravity: 'Antigravity' }
 const labels = { candidate: 'Candidate', setup: 'Setup', review: 'Review' }
@@ -13,6 +14,18 @@ function add(parent, tag, text) {
   return item
 }
 
+function setDownload(link, rows, group, label) {
+  if (link.hasAttribute('href')) URL.revokeObjectURL(link.href)
+  link.removeAttribute('href')
+  link.hidden = !rows.length
+  if (!rows.length) return
+  const scope = stage.value.toLowerCase() || 'all-stages'
+  link.download = ['skill-lens', from.value, to.value, scope, group].join('-') + '.csv'
+  link.textContent = label + ' (' + rows.length + ') ↓'
+  const csv = reviewCSV(rows, from.value, to.value)
+  link.href = URL.createObjectURL(new Blob(['\uFEFF', csv], { type: 'text/csv;charset=utf-8' }))
+}
+
 function showRows(rows) {
   const list = el('skills')
   list.replaceChildren()
@@ -22,7 +35,7 @@ function showRows(rows) {
       const item = add(list, 'li', '')
       add(item, 'a', row.name).href = './?skill=' + encodeURIComponent(row.name)
       add(item, 'span', row.stage)
-      const marker = row.evidence.find(line => line.includes(' integration · '))
+      const marker = row.evidence.filter(line => line.includes(' integration · ')).join(' • ')
       add(item, 'span', marker || row.evidence[0] || 'No marker detected')
     }
     el('more').hidden = list.childElementCount >= rows.length
@@ -37,6 +50,8 @@ function render(rows, initial = '') {
   const { stricter, lighter, unchanged, total } = report
   el('summary').textContent = (stricter + lighter) + ' of ' + total.toLocaleString('en') + ' skills change status'
   el('counts').textContent = stricter + ' need more review · ' + lighter + ' need less · ' + unchanged + ' unchanged'
+  const changes = base.filter(row => row.compat[from.value] !== row.compat[to.value])
+  setDownload(el('export-changes'), changes, 'changes', 'All changes CSV')
   el('caption').textContent = 'Rows · ' + hosts[from.value] + '     /     Columns · ' + hosts[to.value]
   const matrix = el('matrix')
   matrix.replaceChildren()
@@ -50,6 +65,7 @@ function render(rows, initial = '') {
     if (stage.value) params.set('stage', stage.value)
     el('share').href = '?' + params
     history.replaceState(null, '', el('share').href)
+    setDownload(el('export-cell'), skills, key, 'Selection CSV')
     showRows(skills)
   }
   states.forEach((before, i) => {
@@ -104,7 +120,7 @@ async function start() {
     }
     render(rows, initial)
   }
-  stage.onchange = () => refresh()
+  stage.onchange = () => refresh(new URLSearchParams(location.search).get('cell'))
   refresh(query.get('cell'))
   el('work').hidden = false
   el('status').hidden = true

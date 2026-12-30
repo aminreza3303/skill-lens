@@ -37,3 +37,14 @@ footer{margin-top:24px}
  #compare{padding:14px 9px;margin:18px 0}
  .results h2{font-size:18px}
 }
+
+.overview,.links{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+.overview{margin:8px 0 16px}
+.overview #counts{margin:0}
+.download{display:inline-block;background:var(--green);color:white;border-radius:6px;padding:8px 12px;text-decoration:none}
+.download:hover{background:var(--ink)}
+.results{margin-bottom:6px}
+@media(max-width:720px){
+ #compare .overview{display:flex}
+ .links a,.overview a{font-size:13px}
+}

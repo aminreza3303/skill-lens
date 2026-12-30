@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Compare environments · Skill Lens</title>
 <link rel="icon" href="icon.svg"><link rel="stylesheet" href="atlas.css">
-<link rel="stylesheet" href="moves.css">
-<script type="module" src="compare.mjs"></script>
+<link rel="stylesheet" href="moves.css?v=2">
+<script type="module" src="compare.mjs?v=2"></script>
 </head>
 <body>
 <header>
@@ -26,7 +26,7 @@
 </div>
 <section id="compare">
 <h2 id="summary" aria-live="polite"></h2>
-<p id="counts"></p>
+<div class="top overview"><p id="counts"></p><a id="export-changes" class="download" download></a></div>
 <table>
 <caption id="caption"></caption>
 <thead><tr><th>From ↓ / To →</th><th>Candidate</th><th>Setup</th><th>Review</th></tr></thead>
@@ -34,8 +34,8 @@
 </table>
 <p id="guide">Select a count to see the files. Candidate means no marker matched. Setup flags dependencies. Review flags host references or metadata issues. A changed label is a reason to check the source.</p>
 </section>
-<div class="top results"><h2 id="heading"></h2><a id="share">Link to this view</a></div>
-<p class="hint">Open a skill for all signals and the pinned source file.</p>
+<div class="top results"><h2 id="heading"></h2><div class="links"><a id="share">Link to this view</a><a id="export-cell" class="download" download></a></div></div>
+<p class="hint">Open a skill for its source. Each CSV includes evidence, pinned links and blank columns for the reviewer, decision and notes.</p>
 <ul id="skills" class="grid"></ul>
 <button id="more" hidden>Show more ↓</button>
 </div>
